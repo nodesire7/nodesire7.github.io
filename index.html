@@ -54,6 +54,20 @@
     --paper:#fff;
     --canvas:#f8f9fa;
     --nav:#fff;
+    --body-font:"Inter","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;
+    --heading-font:Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif;
+    --type-display:40px;
+    --type-section:24px;
+    --type-card:20px;
+    --type-body:15px;
+    --type-meta:13px;
+    --space-1:4px;
+    --space-2:8px;
+    --space-3:12px;
+    --space-4:16px;
+    --space-6:24px;
+    --space-8:32px;
+    --card-radius:14px;
 }
 
 * {
@@ -64,7 +78,7 @@ body {
     margin:0;
     background:var(--canvas);
     color:var(--ink);
-    font:16px/1.65 "Inter","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    font:var(--type-body)/1.65 var(--body-font);
     -webkit-font-smoothing:antialiased;
 }
 
@@ -107,7 +121,7 @@ button,summary {
 .brand {
     color:var(--ink);
     gap:9px;
-    font:bold 19px/1.2 "Archivo Black",Arial,sans-serif;
+    font:700 var(--type-card)/1.2 var(--body-font);
     letter-spacing:.01em;
     text-decoration:none;
 }
@@ -123,7 +137,7 @@ button,summary {
 .top nav a {
     color:var(--muted);
     text-decoration:none;
-    font-size:14px;
+    font-size:var(--type-body);
 }
 
 .top a[aria-current],.top a:hover {
@@ -137,13 +151,13 @@ button,summary {
     position:relative;
     justify-content:space-between;
     gap:24px;
-    padding:38px 0 32px;
+    padding:var(--space-8) 0;
     border-bottom:1px solid #acbbc9;
 }
 
 .mast h1 {
-    font-family:Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif;
-    font-size:clamp(34px,4vw,48px);
+    font-family:var(--heading-font);
+    font-size:var(--type-display);
     line-height:1.18;
     letter-spacing:.015em;
     margin:0;
@@ -164,12 +178,12 @@ button,summary {
 }
 
 .mast-meta small,.archive-heading>span {
-    font-size:13px;
+    font-size:var(--type-meta);
     color:var(--muted);
 }
 
 .share-button {
-    font-size:14px;
+    font-size:var(--type-body);
     color:var(--ink);
     background:white;
     border:1px solid #bcc7d4;
@@ -209,7 +223,7 @@ button,summary {
 }
 
 .directory h2 small {
-    font-size:12px;
+    font-size:var(--type-meta);
     color:var(--muted);
     font-weight:500;
     margin-left:9px;
@@ -232,13 +246,13 @@ button,summary {
     color:var(--muted);
     padding:10px 12px;
     text-align:left;
-    font-size:15px;
+    font-size:var(--type-body);
     font-weight:600;
     line-height:1.4;
 }
 
 .epic-freebies__tab b {
-    font-size:12px;
+    font-size:var(--type-meta);
     font-variant-numeric:tabular-nums;
     min-width:20px;
     text-align:center;
@@ -282,7 +296,7 @@ button,summary {
 }
 
 .source {
-    font-size:12px;
+    font-size:var(--type-meta);
     flex-wrap:wrap;
     gap:4px 12px;
     color:var(--muted);
@@ -301,7 +315,7 @@ button,summary {
 }
 
 .offer-group {
-    margin:24px 0 36px;
+    margin:var(--space-6) 0 var(--space-8);
 }
 
 .offer-group header {
@@ -309,14 +323,14 @@ button,summary {
 }
 
 .offer-group h2 {
-    font-size:clamp(20px,2.5vw,26px);
+    font-size:var(--type-section);
     line-height:1.3;
     letter-spacing:-.04em;
     margin:0;
 }
 
 .offer-group h2 small {
-    font-size:13px;
+    font-size:var(--type-meta);
     color:var(--muted);
     font-weight:500;
     letter-spacing:normal;
@@ -325,7 +339,7 @@ button,summary {
 }
 
 .offer-group header p {
-    font-size:14px;
+    font-size:var(--type-body);
     margin-top:5px;
 }
 
@@ -333,12 +347,12 @@ button,summary {
     position:relative;
     display:grid;
     grid-template-columns:112px minmax(0,1fr);
-    gap:18px;
-    margin:16px 0;
-    padding:11px;
+    gap:var(--space-4);
+    margin:var(--space-4) 0;
+    padding:var(--space-3);
     background:var(--paper);
     border:1px solid #e2e5e9;
-    border-radius:14px;
+    border-radius:var(--card-radius);
     box-shadow:0 2px 4px #24293306,0 7px 20px #2429330c;
 }
 @media (hover:hover) {
@@ -386,14 +400,14 @@ button,summary {
     overflow-wrap:anywhere;
 }
 .offer h3 {
-    font-size:clamp(17px,2vw,22px);
+    font-size:var(--type-card);
     line-height:1.34;
     font-weight:720;
     margin:6px 0 4px;
 }
 .offer h3 a { color:inherit; text-decoration:none; }
 .offer h3 a:hover { color:var(--accent); text-decoration:underline; }
-.offer-byline { flex-wrap:wrap; gap:4px 8px; color:var(--muted); font-size:12px; }
+.offer-byline { flex-wrap:wrap; gap:4px 8px; color:var(--muted); font-size:var(--type-meta); }
 .condition { padding:1px 8px; border-radius:20px; font-weight:650; }
 .available { color:#355d93; background:#ecf2fa; }
 .upcoming { color:#865616; background:#fbf1db; }
@@ -401,17 +415,17 @@ button,summary {
 .member { color:#5e478d; background:#f1edf9; }
 .window {
     color:#525d70;
-    font-size:13px;
+    font-size:var(--type-meta);
     font-variant-numeric:tabular-nums;
 }
-.timer { display:inline-block; margin-inline-start:6px; color:var(--accent); font-size:12px; }
-.description { font-size:14px; line-height:1.65; color:#454b54; margin:7px 0; }
+.timer { display:inline-block; margin-inline-start:6px; color:var(--accent); font-size:var(--type-meta); }
+.description { font-size:var(--type-body); line-height:1.65; color:#454b54; margin:var(--space-2) 0; }
 .facts {
     display:flex;
     flex-wrap:wrap;
     gap:2px 16px;
-    margin:7px 0;
-    font-size:12px;
+    margin:var(--space-2) 0;
+    font-size:var(--type-meta);
     line-height:1.55;
 }
 .facts div { display:flex; gap:5px; min-width:0; }
@@ -424,7 +438,7 @@ button,summary {
     margin-top:8px;
     min-height:28px;
     border-top:1px dashed #dbe0e6;
-    font-size:13px;
+    font-size:var(--type-meta);
 }
 .more summary { color:var(--muted); width:fit-content; max-width:calc(100% - 98px); }
 .more .facts { display:grid; padding:5px 0; }
@@ -436,14 +450,14 @@ button,summary {
     background:white;
     color:var(--muted);
     padding:16px 18px;
-    font-size:15px;
+    font-size:var(--type-body);
 }
 
 .advert {
     margin:12px 0;
     text-align:center;
     color:var(--muted);
-    font-size:12px;
+    font-size:var(--type-meta);
 }
 
 .advert:not(:has(iframe)):not(:has(ins)) {
@@ -461,7 +475,7 @@ footer.wrap {
     flex-wrap:wrap;
     gap:6px 18px;
     color:var(--muted);
-    font-size:13px;
+    font-size:var(--type-meta);
 }
 
 footer a {
@@ -473,6 +487,8 @@ footer a {
     max-width:1000px;
 }
 
+.archive-download { margin:var(--space-3) var(--space-4) var(--space-6); }
+
 .archive-heading {
     margin:24px 0 12px;
     justify-content:space-between;
@@ -482,8 +498,8 @@ footer a {
 .record {
     background:white;
     border:1px solid var(--line);
-    border-radius:7px;
-    margin:7px 0;
+    border-radius:var(--card-radius);
+    margin:var(--space-2) 0;
 }
 
 .record>summary {
@@ -514,7 +530,7 @@ footer a {
 }
 
 .record>summary span {
-    font-size:13px;
+    font-size:var(--type-meta);
     color:var(--muted);
 }
 
@@ -523,11 +539,11 @@ footer a {
 }
 
 .archive-platform .offer-group {
-    margin:16px 0 22px;
+    margin:var(--space-4) 0 var(--space-6);
 }
 
 .archive-platform h2 {
-    font-size:21px;
+    font-size:var(--type-section);
 }
 
 @media(max-width:900px) {
@@ -545,6 +561,7 @@ footer a {
 }
 
 @media(max-width:720px) {
+    body { --type-display:32px; --type-section:21px; --type-card:18px; --type-body:14px; }
     .wrap {
         width:calc(100% - 32px);
     }
@@ -562,17 +579,17 @@ footer a {
         gap:12px;
     }
     .top nav a {
-        font-size:12px;
+        font-size:var(--type-meta);
     }
     .mast {
         display:block;
         padding:26px 0 20px;
     }
     .mast h1 {
-        font-size:39px;
+        font-size:var(--type-display);
     }
     .mast p {
-        font-size:14px;
+        font-size:var(--type-body);
     }
     .mast-meta {
         margin-top:15px;
@@ -582,10 +599,10 @@ footer a {
         gap:8px;
     }
     .mast-meta small {
-        font-size:12px;
+        font-size:var(--type-meta);
     }
     .share-button {
-        font-size:13px;
+        font-size:var(--type-meta);
         padding:5px 10px;
     }
     .browse {
@@ -597,7 +614,7 @@ footer a {
         margin-bottom:22px;
     }
     .directory h2 {
-        font-size:15px;
+        font-size:var(--type-body);
     }
     .platform-tabs {
         display:flex;
@@ -605,12 +622,12 @@ footer a {
         gap:4px;
         margin-top:8px;
     }
-    .epic-freebies__tab { font-size:13px; padding:6px 8px; background:#edf0f4; }
+    .epic-freebies__tab { font-size:var(--type-meta); padding:6px 8px; background:#edf0f4; }
     .offer-group { margin:16px 0 26px; }
     .offer { grid-template-columns:clamp(68px,21vw,104px) minmax(0,1fr); gap:12px; padding:9px; }
     .offer-copy { padding:0; }
-    .offer h3 { font-size:18px; }
-    .description { font-size:13px; }
+    .offer h3 { font-size:var(--type-card); }
+    .description { font-size:var(--type-body); }
     .archive-platform { padding-inline:8px; }
     .desktop-ad {
         display:none;
@@ -640,7 +657,7 @@ footer a {
 
 .component-state {
     display:block;
-    font-size:12px;
+    font-size:var(--type-meta);
 }
 
 .offer-byline a {
@@ -656,41 +673,41 @@ footer a {
         min-width:10px;
     }
 }
-</style><noscript><style>.platform-tabs{display:none}.epic-freebies__panel.hidden{display:block!important}</style></noscript><meta name="freegame-build" content="46050035703-1"></head>
+</style><noscript><style>.platform-tabs{display:none}.epic-freebies__panel.hidden{display:block!important}</style></noscript><meta name="freegame-build" content="46051606853-1"></head>
 <body>
 <amp-auto-ads type="adsense" data-ad-client="ca-pub-9956808351564739"></amp-auto-ads>
 <header class="top"><div class="wrap"><a class="brand" href="./"><img src="logo.png" width="28" height="28" alt="">GBTGAME</a>
 <nav aria-label="站点导航"><a href="./" aria-current="page">活动速报</a><a href="history/">历史归档</a><a href="feed.xml">RSS 订阅</a></nav></div></header>
 <main class="wrap"><header class="mast"><div><h1>白嫖游戏速报</h1><p>追踪限时领取、会员游戏与跨平台礼包。</p></div>
-<div class="mast-meta"><small>更新于 2026-11-28 02:31（北京时间）</small><a class="share-button" data-share-button href="history/records/20261128022847白嫖信息.webp" download="20261128022847白嫖信息.webp" >下载分享图</a></div></header>
+<div class="mast-meta"><small>更新于 2026-11-28 02:44（北京时间）</small><a class="share-button" data-share-button href="history/records/20261128024419-cards.webp" download="20261128024419-cards.webp" >下载分享图</a></div></header>
 <div class="browse"><aside class="directory"><h2>按来源浏览<small>共 73 项</small></h2>
-<nav class="platform-tabs" aria-label="游戏活动来源" role="tablist"><button id="tab-epic" class="epic-freebies__tab is-active" role="tab" aria-selected="true" aria-controls="free-panel-epic" data-tab="epic" tabindex="0"><span>Epic Games</span><b>3</b></button><button id="tab-steam" class="epic-freebies__tab" role="tab" aria-selected="false" aria-controls="free-panel-steam" data-tab="steam" tabindex="-1"><span>Steam</span><b>2</b></button><button id="tab-psn" class="epic-freebies__tab" role="tab" aria-selected="false" aria-controls="free-panel-psn" data-tab="psn" tabindex="-1"><span>PlayStation</span><b>3</b></button><button id="tab-gog" class="epic-freebies__tab" role="tab" aria-selected="false" aria-controls="free-panel-gog" data-tab="gog" tabindex="-1"><span>GOG</span><b>0</b></button><button id="tab-xbox" class="epic-freebies__tab" role="tab" aria-selected="false" aria-controls="free-panel-xbox" data-tab="xbox" tabindex="-1"><span>Xbox</span><b>35</b></button><button id="tab-itad" class="epic-freebies__tab" role="tab" aria-selected="false" aria-controls="free-panel-itad" data-tab="itad" tabindex="-1"><span>ITAD</span><b>16</b></button><button id="tab-gamerpower" class="epic-freebies__tab" role="tab" aria-selected="false" aria-controls="free-panel-gamerpower" data-tab="gamerpower" tabindex="-1"><span>跨平台赠送</span><b>14</b></button></nav></aside>
-<div class="epic-freebies__panels"><div class="epic-freebies__panel" id="free-panel-epic" role="tabpanel" aria-labelledby="tab-epic" data-panel="epic"><div class="panel-source"><strong>Epic Games</strong><div class="source"><span>已更新 2026-11-28 02:31</span><a href="https://store.epicgames.com/zh-CN/free-games" target="_blank" rel="noopener noreferrer">Epic 游戏商城 ↗</a></div></div><section class="offer-group"><header><h2>本期限免<small>2 项</small></h2><p>在活动期间登录 Epic 账号，将游戏添加到游戏库。</p></header><article class="offer">
+<nav class="platform-tabs" aria-label="游戏活动来源" role="tablist"><button id="tab-epic" class="epic-freebies__tab is-active" role="tab" aria-selected="true" aria-controls="free-panel-epic" data-tab="epic" tabindex="0"><span>Epic Games</span><b>3</b></button><button id="tab-steam" class="epic-freebies__tab" role="tab" aria-selected="false" aria-controls="free-panel-steam" data-tab="steam" tabindex="-1"><span>Steam</span><b>2</b></button><button id="tab-psn" class="epic-freebies__tab" role="tab" aria-selected="false" aria-controls="free-panel-psn" data-tab="psn" tabindex="-1"><span>PlayStation</span><b>3</b></button><button id="tab-gog" class="epic-freebies__tab" role="tab" aria-selected="false" aria-controls="free-panel-gog" data-tab="gog" tabindex="-1"><span>GOG</span><b>1</b></button><button id="tab-xbox" class="epic-freebies__tab" role="tab" aria-selected="false" aria-controls="free-panel-xbox" data-tab="xbox" tabindex="-1"><span>Xbox</span><b>35</b></button><button id="tab-itad" class="epic-freebies__tab" role="tab" aria-selected="false" aria-controls="free-panel-itad" data-tab="itad" tabindex="-1"><span>ITAD</span><b>16</b></button><button id="tab-gamerpower" class="epic-freebies__tab" role="tab" aria-selected="false" aria-controls="free-panel-gamerpower" data-tab="gamerpower" tabindex="-1"><span>跨平台赠送</span><b>13</b></button></nav></aside>
+<div class="epic-freebies__panels"><div class="epic-freebies__panel" id="free-panel-epic" role="tabpanel" aria-labelledby="tab-epic" data-panel="epic"><div class="panel-source"><strong>Epic Games</strong><div class="source"><span>已更新 2026-11-28 02:44</span><a href="https://store.epicgames.com/zh-CN/free-games" target="_blank" rel="noopener noreferrer">Epic 游戏商城 ↗</a></div></div><section class="offer-group"><header><h2>本期限免<small>2 项</small></h2><p>在活动期间登录 Epic 账号，将游戏添加到游戏库。</p></header><article class="offer">
         <div class="art" aria-hidden="true" data-platform="epic"><span>Epic</span><img src="https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-pr4o2.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition available">限时领取</span><span>Epic Games</span></div>
-        <h3><a href="https://store.epicgames.com/zh-CN/p/bread-and-fred-1db362" target="_blank" rel="noopener noreferrer">Bread and Fred</a></h3><div class="window">开放 2026-11-27 00:00　截止 2026-12-04 00:00<span class="timer" data-countdown-target="1796313600000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 5天 21:28:36</span></div><p class="description">Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy…</p>
+        <h3><a href="https://store.epicgames.com/zh-CN/p/bread-and-fred-1db362" target="_blank" rel="noopener noreferrer">Bread and Fred</a></h3><div class="window">开放 2026-11-27 00:00　截止 2026-12-04 00:00<span class="timer" data-countdown-target="1796313600000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 5天 21:15:30</span></div><p class="description">Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy…</p>
         <dl class="facts"><div><dt>原价</dt><dd>¥47.00</dd></div><div><dt>地区</dt><dd>中国大陆</dd></div><div><dt>发行商</dt><dd>Atari</dd></div></dl>
         <div class="offer-foot"><details class="more"><summary>更多游戏资料</summary><dl class="facts"><div><dt>完整简介</dt><dd>Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.</dd></div><div><dt>开发商</dt><dd>Atari</dd></div></dl></details><a class="store-link" href="https://store.epicgames.com/zh-CN/p/bread-and-fred-1db362" target="_blank" rel="noopener noreferrer">查看商店<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="epic"><span>Epic</span><img src="https://assets.isthereanydeal.com/019f62ea-4de4-734f-ac26-d94cb55fef39/banner600.png?t=1784223611" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition available">零元优惠</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://itad.link/019f62ea-4dd6-715c-ba5c-17520a280a59/?app=1rl7p4" target="_blank" rel="noopener noreferrer">Contractor: The Clean Up Part II</a></h3><div class="window">截止 2026-12-02 18:00<span class="timer" data-countdown-target="1796205600000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 4天 15:28:36</span></div><p class="description">Epic Game Store 限时免费</p>
+        <h3><a href="https://itad.link/019f62ea-4dd6-715c-ba5c-17520a280a59/?app=1rl7p4" target="_blank" rel="noopener noreferrer">Contractor: The Clean Up Part II</a></h3><div class="window">截止 2026-12-02 18:00<span class="timer" data-countdown-target="1796205600000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 4天 15:15:30</span></div><p class="description">Epic Game Store 限时免费</p>
         <dl class="facts"><div><dt>原价</dt><dd>19.99 CNY</dd></div><div><dt>现价</dt><dd>免费</dd></div><div><dt>地区</dt><dd>中国大陆</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://itad.link/019f62ea-4dd6-715c-ba5c-17520a280a59/?app=1rl7p4" target="_blank" rel="noopener noreferrer">查看商店<span aria-hidden="true"> ↗</span></a></div></div></article></section><section class="offer-group"><header><h2>即将开放<small>1 项</small></h2><p>按预计开放时间排列，具体安排以商店公告为准。</p></header><article class="offer">
         <div class="art" aria-hidden="true" data-platform="epic"><span>Epic</span><img src="https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition upcoming">活动预告</span><span>Epic Games</span></div>
-        <h3><a href="https://store.epicgames.com/zh-CN/p/strange-antiquities-e37660" target="_blank" rel="noopener noreferrer">Strange Antiquities</a></h3><div class="window">开放 2026-12-04 00:00　截止 2026-12-11 00:00<span class="timer" data-countdown-target="1796313600000" data-countdown-prefix="距开放" data-countdown-finished="已到开放时间">距开放 5天 21:28:36</span></div><p class="description">Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice…</p>
+        <h3><a href="https://store.epicgames.com/zh-CN/p/strange-antiquities-e37660" target="_blank" rel="noopener noreferrer">Strange Antiquities</a></h3><div class="window">开放 2026-12-04 00:00　截止 2026-12-11 00:00<span class="timer" data-countdown-target="1796313600000" data-countdown-prefix="距开放" data-countdown-finished="已到开放时间">距开放 5天 21:15:30</span></div><p class="description">Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice…</p>
         <dl class="facts"><div><dt>原价</dt><dd>¥56.00</dd></div><div><dt>地区</dt><dd>中国大陆</dd></div><div><dt>发行商</dt><dd>Iceberg Interactive</dd></div></dl>
-        <div class="offer-foot"><details class="more"><summary>更多游戏资料</summary><dl class="facts"><div><dt>完整简介</dt><dd>Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you&#x27;ll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.</dd></div><div><dt>开发商</dt><dd>Iceberg Interactive</dd></div></dl></details><a class="store-link" href="https://store.epicgames.com/zh-CN/p/strange-antiquities-e37660" target="_blank" rel="noopener noreferrer">查看商店<span aria-hidden="true"> ↗</span></a></div></div></article></section></div><div class="epic-freebies__panel hidden" id="free-panel-steam" role="tabpanel" aria-labelledby="tab-steam" data-panel="steam"><div class="panel-source"><strong>Steam</strong><div class="source"><span>已更新 2026-11-28 02:31</span><a href="https://store.steampowered.com/search/?specials=1&amp;maxprice=free" target="_blank" rel="noopener noreferrer">Steam 商店 ↗</a><a href="https://store.steampowered.com/search/?maxprice=free&amp;specials=1&amp;ndl=1&amp;cc=cn&amp;l=schinese" target="_blank" rel="noopener noreferrer">数据来源 ↗</a></div></div><section class="offer-group"><header><h2>站外领取 · Steam 激活<small>2 项</small></h2><p>GamerPower 收录的完整游戏赠送，领取条件和剩余名额以活动页为准。</p></header><article class="offer">
+        <div class="offer-foot"><details class="more"><summary>更多游戏资料</summary><dl class="facts"><div><dt>完整简介</dt><dd>Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you&#x27;ll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.</dd></div><div><dt>开发商</dt><dd>Iceberg Interactive</dd></div></dl></details><a class="store-link" href="https://store.epicgames.com/zh-CN/p/strange-antiquities-e37660" target="_blank" rel="noopener noreferrer">查看商店<span aria-hidden="true"> ↗</span></a></div></div></article></section></div><div class="epic-freebies__panel hidden" id="free-panel-steam" role="tabpanel" aria-labelledby="tab-steam" data-panel="steam"><div class="panel-source"><strong>Steam</strong><div class="source"><span>已更新 2026-11-28 02:44</span><a href="https://store.steampowered.com/search/?specials=1&amp;maxprice=free" target="_blank" rel="noopener noreferrer">Steam 商店 ↗</a><a href="https://store.steampowered.com/search/?maxprice=free&amp;specials=1&amp;ndl=1&amp;cc=cn&amp;l=schinese" target="_blank" rel="noopener noreferrer">数据来源 ↗</a></div></div><section class="offer-group"><header><h2>站外领取 · Steam 激活<small>2 项</small></h2><p>GamerPower 收录的完整游戏赠送，领取条件和剩余名额以活动页为准。</p></header><article class="offer">
         <div class="art" aria-hidden="true" data-platform="steam"><span>Steam</span><img src="https://www.gamerpower.com/offers/1b/6b0967296e680.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
-        <div class="offer-copy"><div class="offer-byline"><span class="condition available">站外赠送</span><span><a href="https://www.gamerpower.com/giveaways/steam/free-games" target="_blank" rel="noopener noreferrer">GamerPower</a></span></div>
+        <div class="offer-copy"><div class="offer-byline"><span class="condition available">站外赠送</span><span><a href="https://www.gamerpower.com/vertical-drop-heroes-hd-steam-key-giveaway" target="_blank" rel="noopener noreferrer">GamerPower</a></span></div>
         <h3><a href="https://www.gamerpower.com/vertical-drop-heroes-hd-steam-key-giveaway" target="_blank" rel="noopener noreferrer">Vertical Drop Heroes HD Steam Key Giveaway</a></h3><div class="window">截止 2026-11-28 23:59:00（来源未注明时区）</div><p class="description">Claim your free Vertical Drop Heroes HD Steam key via Fanatical and keep this Steam game forever! Vertical Drop Heroes is a 2d…</p>
         <dl class="facts"><div><dt>参考价值</dt><dd>$6.99</dd></div><div><dt>设备</dt><dd>PC, Steam</dd></div></dl>
         <div class="offer-foot"><details class="more"><summary>领取步骤与资料</summary><dl class="facts"><div><dt>完整简介</dt><dd>Claim your free Vertical Drop Heroes HD Steam key via Fanatical and keep this Steam game forever! Vertical Drop Heroes is a 2d procedural platformer RPG with roguelike elements. Don´t miss it!</dd></div><div><dt>领取步骤</dt><dd>1. Login into your Fanatical account and subscribe to their newsletter 2. Link a valid Steam account and unlock your Steam key! 3. Launch the Steam client and click the Games menu option. 4. Choose &quot;activate a Product on Steam&quot; to redeem your Steam key.</dd></div></dl></details><a class="store-link" href="https://www.gamerpower.com/vertical-drop-heroes-hd-steam-key-giveaway" target="_blank" rel="noopener noreferrer">查看领取条件<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="steam"><span>Steam</span><img src="https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
-        <div class="offer-copy"><div class="offer-byline"><span class="condition available">站外赠送</span><span><a href="https://www.gamerpower.com/giveaways/steam/free-games" target="_blank" rel="noopener noreferrer">GamerPower</a></span></div>
+        <div class="offer-copy"><div class="offer-byline"><span class="condition available">站外赠送</span><span><a href="https://www.gamerpower.com/dwarven-realms-steam-key-giveaway" target="_blank" rel="noopener noreferrer">GamerPower</a></span></div>
         <h3><a href="https://www.gamerpower.com/dwarven-realms-steam-key-giveaway" target="_blank" rel="noopener noreferrer">Dwarven Realms (Steam) Key Giveaway</a></h3><div class="window">截止时间未公布</div><p class="description">Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please…</p>
         <dl class="facts"><div><dt>参考价值</dt><dd>$9.99</dd></div><div><dt>设备</dt><dd>PC, Steam</dd></div></dl>
-        <div class="offer-foot"><details class="more"><summary>领取步骤与资料</summary><dl class="facts"><div><dt>完整简介</dt><dd>Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please note this Steam Key giveaway requires 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP daily for free.</dd></div><div><dt>领取步骤</dt><dd>1. Log in to your free Alienware account and click the button to unlock your key (10 ARP required). 2. Launch the Steam client and click the Games menu option. 3. Choose &quot;activate a Product on Steam&quot; to redeem your Steam key.</dd></div></dl></details><a class="store-link" href="https://www.gamerpower.com/dwarven-realms-steam-key-giveaway" target="_blank" rel="noopener noreferrer">查看领取条件<span aria-hidden="true"> ↗</span></a></div></div></article></section><section class="offer-group"><header><h2>Steam 商店限免<small>0 项</small></h2><p>游戏和追加内容均可能入选。领取追加内容前，请确认是否需要本体。</p></header><p class="empty">本次记录中没有收录此类活动。</p></section></div><div class="epic-freebies__panel hidden" id="free-panel-psn" role="tabpanel" aria-labelledby="tab-psn" data-panel="psn"><div class="panel-source"><strong>PlayStation</strong><div class="source"><span>已更新 2026-11-28 02:31</span><a href="https://www.playstation.com/zh-hans-hk/ps-plus/whats-new/" target="_blank" rel="noopener noreferrer">PS Plus 香港 ↗</a><a href="https://www.playstation.com/zh-hans-hk/ps-plus/whats-new/#monthly-games" target="_blank" rel="noopener noreferrer">数据来源 ↗</a></div></div><section class="offer-group"><header><h2>PlayStation 活动<small>3 项</small></h2><p>月度游戏需要有效的 PS Plus 会员资格，适用地区以商店为准。</p></header><article class="offer">
+        <div class="offer-foot"><details class="more"><summary>领取步骤与资料</summary><dl class="facts"><div><dt>完整简介</dt><dd>Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please note this Steam Key giveaway requires 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP daily for free.</dd></div><div><dt>领取步骤</dt><dd>1. Log in to your free Alienware account and click the button to unlock your key (10 ARP required). 2. Launch the Steam client and click the Games menu option. 3. Choose &quot;activate a Product on Steam&quot; to redeem your Steam key.</dd></div></dl></details><a class="store-link" href="https://www.gamerpower.com/dwarven-realms-steam-key-giveaway" target="_blank" rel="noopener noreferrer">查看领取条件<span aria-hidden="true"> ↗</span></a></div></div></article></section><section class="offer-group"><header><h2>Steam 商店限免<small>0 项</small></h2><p>游戏和追加内容均可能入选。领取追加内容前，请确认是否需要本体。</p></header><p class="empty">本次记录中没有收录此类活动。</p></section></div><div class="epic-freebies__panel hidden" id="free-panel-psn" role="tabpanel" aria-labelledby="tab-psn" data-panel="psn"><div class="panel-source"><strong>PlayStation</strong><div class="source"><span>已更新 2026-11-28 02:44</span><a href="https://www.playstation.com/zh-hans-hk/ps-plus/whats-new/" target="_blank" rel="noopener noreferrer">PS Plus 香港 ↗</a><a href="https://www.playstation.com/zh-hans-hk/ps-plus/whats-new/#monthly-games" target="_blank" rel="noopener noreferrer">数据来源 ↗</a></div></div><section class="offer-group"><header><h2>PlayStation 活动<small>3 项</small></h2><p>月度游戏需要有效的 PS Plus 会员资格，适用地区以商店为准。</p></header><article class="offer">
         <div class="art" aria-hidden="true" data-platform="psn"><span>PS Plus</span><img src="https://gmedia.playstation.com/is/image/SIEPDC/dead-island-screenshot-04-en-21nov22" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition member">会员游戏</span><span>PlayStation</span></div>
         <h3><a href="https://www.playstation.com/zh-hans-hk/games/dead-island-2/" target="_blank" rel="noopener noreferrer">Dead Island 2</a></h3><div class="window">截止时间未公布</div><p class="description">制作创意十足的丧尸屠戮武器，对抗占领洛杉矶的尸潮，您可以独自战斗，也可以与朋友在线联机。</p>
@@ -705,7 +722,12 @@ footer a {
         <div class="offer-copy"><div class="offer-byline"><span class="condition member">会员游戏</span><span>PlayStation</span></div>
         <h3><a href="https://www.playstation.com/zh-hans-hk/games/monster-train-2/" target="_blank" rel="noopener noreferrer">怪物火车2</a></h3><div class="window">截止时间未公布</div><p class="description">在这款策略卡牌构建游戏中，带领天使与恶魔氏族登上新打造的火车，为拯救世界而战。</p>
         <dl class="facts"><div><dt>现价</dt><dd>PS Plus 会员领取</dd></div><div><dt>地区</dt><dd>中国香港</dd></div><div><dt>设备</dt><dd>PS5</dd></div><div><dt>发行商</dt><dd>Big Fan</dd></div></dl>
-        <div class="offer-foot"><details class="more"><summary>更多游戏资料</summary><dl class="facts"><div><dt>发行日期</dt><dd>2025/5/21</dd></div></dl></details><a class="store-link" href="https://www.playstation.com/zh-hans-hk/games/monster-train-2/" target="_blank" rel="noopener noreferrer">查看商店<span aria-hidden="true"> ↗</span></a></div></div></article></section></div><div class="epic-freebies__panel hidden" id="free-panel-gog" role="tabpanel" aria-labelledby="tab-gog" data-panel="gog"><div class="panel-source"><strong>GOG</strong><div class="source"><span>已更新 2026-11-28 02:31</span><a href="https://www.gog.com/en/games?price=free" target="_blank" rel="noopener noreferrer">GOG 商店 ↗</a><a href="https://www.gog.com/zh/games?priceRange=0,0" target="_blank" rel="noopener noreferrer">数据来源 ↗</a></div></div><section class="offer-group"><header><h2>GOG 免费游戏<small>0 项</small></h2><p>中国区商店的零元折扣与限时赠送，具体期限见商品页。</p></header><p class="empty">本次记录中没有收录此类活动。</p></section></div><div class="epic-freebies__panel hidden" id="free-panel-xbox" role="tabpanel" aria-labelledby="tab-xbox" data-panel="xbox"><div class="panel-source"><strong>Xbox</strong><div class="source"><span>已更新 2026-11-28 02:31</span><a href="https://www.xbox.com/zh-hk/games" target="_blank" rel="noopener noreferrer">Xbox 商店 ↗</a><a href="https://www.xbox.com/zh-HK/xbox-game-pass/games" target="_blank" rel="noopener noreferrer">数据来源 ↗</a></div></div><section class="offer-group"><header><h2>Xbox 活动<small>35 项</small></h2><p>收录香港 Xbox Game Pass Ultimate 主机目录近期新增的游戏以及零元优惠。会员游戏在订阅有效且仍在库时可玩。</p></header><article class="offer">
+        <div class="offer-foot"><details class="more"><summary>更多游戏资料</summary><dl class="facts"><div><dt>发行日期</dt><dd>2025/5/21</dd></div></dl></details><a class="store-link" href="https://www.playstation.com/zh-hans-hk/games/monster-train-2/" target="_blank" rel="noopener noreferrer">查看商店<span aria-hidden="true"> ↗</span></a></div></div></article></section></div><div class="epic-freebies__panel hidden" id="free-panel-gog" role="tabpanel" aria-labelledby="tab-gog" data-panel="gog"><div class="panel-source"><strong>GOG</strong><div class="source"><span>已更新 2026-11-28 02:44</span><a href="https://www.gog.com/en/games?price=free" target="_blank" rel="noopener noreferrer">GOG 商店 ↗</a><a href="https://www.gog.com/zh/games?priceRange=0,0" target="_blank" rel="noopener noreferrer">数据来源 ↗</a></div></div><section class="offer-group"><header><h2>GOG 商店限免<small>1 项</small></h2><p>在 GOG 商店或首页赠送横幅领取。</p></header><article class="offer">
+        <div class="art" aria-hidden="true" data-platform="gog"><span>GOG</span><img src="https://images.gog-statics.com/598e417b19d737ce12af0e2c5136cd420d502d760d3cceac7d2cb71afb4e37c9.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
+        <div class="offer-copy"><div class="offer-byline"><span class="condition available">首页赠送</span><span><a href="https://www.gamerpower.com/dead-age-2-gog-giveaway" target="_blank" rel="noopener noreferrer">GamerPower</a></span></div>
+        <h3><a href="https://www.gog.com/en/#giveaway" target="_blank" rel="noopener noreferrer">Dead Age 2</a></h3><div class="window">截止 2026-11-30 22:00<span class="timer" data-countdown-target="1796047259000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 2天 19:16:29</span></div><p class="description">Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat…</p>
+        <dl class="facts"><div><dt>参考价值</dt><dd>$17.99</dd></div><div><dt>设备</dt><dd>PC, GOG, DRM-Free</dd></div></dl>
+        <div class="offer-foot"><details class="more"><summary>领取步骤与资料</summary><dl class="facts"><div><dt>完整简介</dt><dd>Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat and survival all in one.</dd></div><div><dt>领取步骤</dt><dd>1. Click the &quot;Go to giveaway&quot; green button and you will be redirected to the GOG home page 2. Scroll down until you find the game banner. 3. Click the &quot;Get it Free&quot; button and login into your GOG account to unlock the game.</dd></div></dl></details><a class="store-link" href="https://www.gog.com/en/#giveaway" target="_blank" rel="noopener noreferrer">去 GOG 领取<span aria-hidden="true"> ↗</span></a></div></div></article></section><section class="offer-group"><header><h2>站外领取 · GOG 兑换<small>0 项</small></h2><p>先到活动主办方领取，再按活动说明兑换到 GOG 账号。</p></header><p class="empty">本次记录中没有收录此类活动。</p></section></div><div class="epic-freebies__panel hidden" id="free-panel-xbox" role="tabpanel" aria-labelledby="tab-xbox" data-panel="xbox"><div class="panel-source"><strong>Xbox</strong><div class="source"><span>已更新 2026-11-28 02:44</span><a href="https://www.xbox.com/zh-hk/games" target="_blank" rel="noopener noreferrer">Xbox 商店 ↗</a><a href="https://www.xbox.com/zh-HK/xbox-game-pass/games" target="_blank" rel="noopener noreferrer">数据来源 ↗</a></div></div><section class="offer-group"><header><h2>Xbox 活动<small>35 项</small></h2><p>收录香港 Xbox Game Pass Ultimate 主机目录近期新增的游戏以及零元优惠。会员游戏在订阅有效且仍在库时可玩。</p></header><article class="offer">
         <div class="art" aria-hidden="true" data-platform="xbox"><span>Xbox</span><img src="https://store-images.s-microsoft.com/image/apps.26633.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.2fde4c71-985a-4bc8-abf0-feb15e7535f6" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition member">会员游戏</span><span>Xbox</span></div>
         <h3><a href="https://www.xbox.com/zh-HK/games/store/-/9NFZHXPSB473" target="_blank" rel="noopener noreferrer">Arkheron (Game Preview)</a></h3><div class="window">离库时间未公布</div><p class="description">《Arkheron》是一款快節奏的團隊 PvP 遊戲，物品會賦予你強大的能力。組合這些能力，憑藉技術與創意智取敵對隊伍，一路登上高塔。每一局都在考驗你的應變與生存能力，促使你精通全新的組合。</p>
@@ -880,97 +902,92 @@ footer a {
         <div class="offer-copy"><div class="offer-byline"><span class="condition available">零元优惠</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
         <h3><a href="https://itad.link/01a187ad-2368-72dd-afc8-0c82c317116b/?app=1rl7p4" target="_blank" rel="noopener noreferrer">TrayCade</a></h3><div class="window">截止时间未公布</div><p class="description">Microsoft Store 限时免费</p>
         <dl class="facts"><div><dt>原价</dt><dd>49 CNY</dd></div><div><dt>现价</dt><dd>免费</dd></div><div><dt>地区</dt><dd>中国大陆</dd></div><div><dt>设备</dt><dd>Windows</dd></div></dl>
-        <div class="offer-foot"><a class="store-link" href="https://itad.link/01a187ad-2368-72dd-afc8-0c82c317116b/?app=1rl7p4" target="_blank" rel="noopener noreferrer">查看商店<span aria-hidden="true"> ↗</span></a></div></div></article></section></div><div class="epic-freebies__panel hidden" id="free-panel-itad" role="tabpanel" aria-labelledby="tab-itad" data-panel="itad"><div class="panel-source"><strong>ITAD</strong><div class="source"><span>已更新 2026-11-28 02:31</span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal ↗</a><a href="https://isthereanydeal.com/giveaways/" target="_blank" rel="noopener noreferrer">数据来源 ↗</a></div></div><section class="offer-group"><header><h2>零元折扣<small>1 项</small></h2><p>优惠来自 IsThereAnyDeal 收录的商店。<span class="component-state">已更新 2026-11-28 02:31</span></p></header><article class="offer">
+        <div class="offer-foot"><a class="store-link" href="https://itad.link/01a187ad-2368-72dd-afc8-0c82c317116b/?app=1rl7p4" target="_blank" rel="noopener noreferrer">查看商店<span aria-hidden="true"> ↗</span></a></div></div></article></section></div><div class="epic-freebies__panel hidden" id="free-panel-itad" role="tabpanel" aria-labelledby="tab-itad" data-panel="itad"><div class="panel-source"><strong>ITAD</strong><div class="source"><span>已更新 2026-11-28 02:44</span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal ↗</a><a href="https://isthereanydeal.com/giveaways/" target="_blank" rel="noopener noreferrer">数据来源 ↗</a></div></div><section class="offer-group"><header><h2>零元折扣<small>1 项</small></h2><p>优惠来自 IsThereAnyDeal 收录的商店。<span class="component-state">已更新 2026-11-28 02:44</span></p></header><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition available">零元优惠</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
         <h3><a href="https://itad.link/019f3ec2-a4c2-70e8-b4df-1231a2b9a417/?app=1rl7p4" target="_blank" rel="noopener noreferrer">Stellar End Demo Version</a></h3><div class="window">截止时间未公布</div>
         <dl class="facts"><div><dt>商店</dt><dd>Humble Store</dd></div><div><dt>原价</dt><dd>0.07 CNY</dd></div><div><dt>现价</dt><dd>0</dd></div><div><dt>地区</dt><dd>中国大陆</dd></div><div><dt>设备</dt><dd>Windows</dd></div></dl>
-        <div class="offer-foot"><a class="store-link" href="https://itad.link/019f3ec2-a4c2-70e8-b4df-1231a2b9a417/?app=1rl7p4" target="_blank" rel="noopener noreferrer">查看商店<span aria-hidden="true"> ↗</span></a></div></div></article></section><section class="offer-group"><header><h2>游戏礼包与慈善包<small>15 项</small></h2><p>组合包可能需要付费，各档价格及包含内容以商店为准。<span class="component-state">已更新 2026-11-28 02:31</span></p></header><article class="offer">
+        <div class="offer-foot"><a class="store-link" href="https://itad.link/019f3ec2-a4c2-70e8-b4df-1231a2b9a417/?app=1rl7p4" target="_blank" rel="noopener noreferrer">查看商店<span aria-hidden="true"> ↗</span></a></div></div></article></section><section class="offer-group"><header><h2>游戏礼包与慈善包<small>15 项</small></h2><p>组合包可能需要付费，各档价格及包含内容以商店为准。<span class="component-state">已更新 2026-11-28 02:44</span></p></header><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span><img src="https://hb-prd.imgix.net/product-media/a7f3fa91dc1cac29c133ce43665dc07f90c8fdf4.png" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Farc-system-works-evo-collection-holiday-encore" target="_blank" rel="noopener noreferrer">Holiday Encore 2026: Arc Systems Works: Evo Collection</a></h3><div class="window">截止 2026-12-01 01:00<span class="timer" data-countdown-target="1796058035000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 2天 22:29:11</span></div>
+        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Farc-system-works-evo-collection-holiday-encore" target="_blank" rel="noopener noreferrer">Holiday Encore 2026: Arc Systems Works: Evo Collection</a></h3><div class="window">截止 2026-12-01 01:00<span class="timer" data-countdown-target="1796058035000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 2天 22:16:05</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>Humble Bundle</dd></div><div><dt>内容</dt><dd>9 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Farc-system-works-evo-collection-holiday-encore" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://itch.io/s/225969/creator-day-black-friday-2026" target="_blank" rel="noopener noreferrer">Creator Day &amp; Black Friday 2026</a></h3><div class="window">截止 2026-12-12 00:56<span class="timer" data-countdown-target="1797008208000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 13天 22:25:24</span></div>
+        <h3><a href="https://itch.io/s/225969/creator-day-black-friday-2026" target="_blank" rel="noopener noreferrer">Creator Day &amp; Black Friday 2026</a></h3><div class="window">截止 2026-12-12 00:56<span class="timer" data-countdown-target="1797008208000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 13天 22:12:18</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>Itch.io</dd></div><div><dt>内容</dt><dd>3 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://itch.io/s/225969/creator-day-black-friday-2026" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://www.awin1.com/cread.php?awinmid=118821&amp;awinaffid=235265&amp;ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-boomer-shooter-bundle" target="_blank" rel="noopener noreferrer">Build Your Own Boomer Shooter Bundle</a></h3><div class="window">截止 2026-12-13 23:00<span class="timer" data-countdown-target="1797174000000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 15天 20:28:36</span></div>
+        <h3><a href="https://www.awin1.com/cread.php?awinmid=118821&amp;awinaffid=235265&amp;ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-boomer-shooter-bundle" target="_blank" rel="noopener noreferrer">Build Your Own Boomer Shooter Bundle</a></h3><div class="window">截止 2026-12-13 23:00<span class="timer" data-countdown-target="1797174000000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 15天 20:15:30</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>Fanatical</dd></div><div><dt>内容</dt><dd>30 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://www.awin1.com/cread.php?awinmid=118821&amp;awinaffid=235265&amp;ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-boomer-shooter-bundle" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span><img src="https://hb-prd.imgix.net/product-media/7e7d4f8a4a7d60b09d9b0e531a17e852ff825952.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbuilders-blueprint-bundle" target="_blank" rel="noopener noreferrer">Builder&#x27;s Blueprint Bundle</a></h3><div class="window">截止 2026-12-17 13:00<span class="timer" data-countdown-target="1797483609000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 19天 10:28:45</span></div>
+        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbuilders-blueprint-bundle" target="_blank" rel="noopener noreferrer">Builder&#x27;s Blueprint Bundle</a></h3><div class="window">截止 2026-12-17 13:00<span class="timer" data-countdown-target="1797483609000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 19天 10:15:39</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>Humble Bundle</dd></div><div><dt>内容</dt><dd>9 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbuilders-blueprint-bundle" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://www.awin1.com/cread.php?awinmid=118821&amp;awinaffid=235265&amp;ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-casual-bundle" target="_blank" rel="noopener noreferrer">Build Your Own Casual Bundle</a></h3><div class="window">截止 2026-12-28 22:00<span class="timer" data-countdown-target="1798466400000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 30天 19:28:36</span></div>
+        <h3><a href="https://www.awin1.com/cread.php?awinmid=118821&amp;awinaffid=235265&amp;ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-casual-bundle" target="_blank" rel="noopener noreferrer">Build Your Own Casual Bundle</a></h3><div class="window">截止 2026-12-28 22:00<span class="timer" data-countdown-target="1798466400000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 30天 19:15:30</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>Fanatical</dd></div><div><dt>内容</dt><dd>17 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://www.awin1.com/cread.php?awinmid=118821&amp;awinaffid=235265&amp;ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-casual-bundle" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span><img src="https://hb-prd.imgix.net/product-media/5f5e243fd26a7fd714bafc13fc7b8ba0e42d5be1.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fdeck-the-halls-with-deckbuilders" target="_blank" rel="noopener noreferrer">Deck the Halls with Deckbuilders Bundle</a></h3><div class="window">截止 2026-12-12 12:59<span class="timer" data-countdown-target="1797051599000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 14天 10:28:35</span></div>
+        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fdeck-the-halls-with-deckbuilders" target="_blank" rel="noopener noreferrer">Deck the Halls with Deckbuilders Bundle</a></h3><div class="window">截止 2026-12-12 12:59<span class="timer" data-countdown-target="1797051599000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 14天 10:15:29</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>Humble Bundle</dd></div><div><dt>内容</dt><dd>7 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fdeck-the-halls-with-deckbuilders" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://www.awin1.com/cread.php?awinmid=118821&amp;awinaffid=235265&amp;ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fcapcom-collection-build-your-own-bundle" target="_blank" rel="noopener noreferrer">Build Your Own Capcom Collection (Black Friday Edition)</a></h3><div class="window">截止 2026-12-01 07:59<span class="timer" data-countdown-target="1796083145000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 3天 05:27:41</span></div>
+        <h3><a href="https://www.awin1.com/cread.php?awinmid=118821&amp;awinaffid=235265&amp;ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fcapcom-collection-build-your-own-bundle" target="_blank" rel="noopener noreferrer">Build Your Own Capcom Collection (Black Friday Edition)</a></h3><div class="window">截止 2026-12-01 07:59<span class="timer" data-countdown-target="1796083145000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 3天 05:14:35</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>Fanatical</dd></div><div><dt>内容</dt><dd>27 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://www.awin1.com/cread.php?awinmid=118821&amp;awinaffid=235265&amp;ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fcapcom-collection-build-your-own-bundle" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span><img src="https://hb-prd.imgix.net/product-media/a15cad60a576fbed372f691ea9788c65cae925f2.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fcovert-operations-stealth-bundle" target="_blank" rel="noopener noreferrer">Covert Operations: Stealth Bundle</a></h3><div class="window">截止 2026-12-10 13:00<span class="timer" data-countdown-target="1796878821000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 12天 10:28:57</span></div>
+        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fcovert-operations-stealth-bundle" target="_blank" rel="noopener noreferrer">Covert Operations: Stealth Bundle</a></h3><div class="window">截止 2026-12-10 13:00<span class="timer" data-countdown-target="1796878821000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 12天 10:15:51</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>Humble Bundle</dd></div><div><dt>内容</dt><dd>14 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fcovert-operations-stealth-bundle" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span><img src="https://hb-prd.imgix.net/product-media/bfbc43d900692b38eec1aca229d80a4e42b6ee71.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbetter-with-friends-co-op-buddy-packs" target="_blank" rel="noopener noreferrer">Better with Friends Co-op Buddy Packs</a></h3><div class="window">截止 2026-12-08 13:00<span class="timer" data-countdown-target="1796706008000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 10天 10:28:44</span></div>
+        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbetter-with-friends-co-op-buddy-packs" target="_blank" rel="noopener noreferrer">Better with Friends Co-op Buddy Packs</a></h3><div class="window">截止 2026-12-08 13:00<span class="timer" data-countdown-target="1796706008000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 10天 10:15:38</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>Humble Bundle</dd></div><div><dt>内容</dt><dd>9 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbetter-with-friends-co-op-buddy-packs" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span><img src="https://www.indiegalacdn.com/bundle_cover/og_image/cursed-gate-bundle-fb.jpg?v=20261121" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://www.indiegala.com/bundle/cursed-gate-bundle?ref=itad" target="_blank" rel="noopener noreferrer">Cursed Gate Bundle</a></h3><div class="window">截止 2027-01-18 20:00<span class="timer" data-countdown-target="1800273634000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 51天 17:29:10</span></div>
+        <h3><a href="https://www.indiegala.com/bundle/cursed-gate-bundle?ref=itad" target="_blank" rel="noopener noreferrer">Cursed Gate Bundle</a></h3><div class="window">截止 2027-01-18 20:00<span class="timer" data-countdown-target="1800273634000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 51天 17:16:04</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>IndieGala</dd></div><div><dt>内容</dt><dd>9 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://www.indiegala.com/bundle/cursed-gate-bundle?ref=itad" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span><img src="https://cdn.digiphilestatic.com/bundles/10792e44-b240-43b3-96ac-084ca479ac49.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://www.digiphile.co/thankmas?linkId=lp_988272&amp;sourceId=itad&amp;tenantId=digiphile" target="_blank" rel="noopener noreferrer">Jacksepticeye&#x27;s Thankmas 2026 Collection</a></h3><div class="window">截止 2026-12-06 14:00<span class="timer" data-countdown-target="1796536836000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 8天 11:29:12</span></div>
+        <h3><a href="https://www.digiphile.co/thankmas?linkId=lp_988272&amp;sourceId=itad&amp;tenantId=digiphile" target="_blank" rel="noopener noreferrer">Jacksepticeye&#x27;s Thankmas 2026 Collection</a></h3><div class="window">截止 2026-12-06 14:00<span class="timer" data-countdown-target="1796536836000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 8天 11:16:06</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>Digiphile</dd></div><div><dt>内容</dt><dd>11 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://www.digiphile.co/thankmas?linkId=lp_988272&amp;sourceId=itad&amp;tenantId=digiphile" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span><img src="https://media.greenmangamingbundles.com/media/images/HomepageBanner_TripW.original.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://greenmangaming.sjv.io/c/2545989/3298418/15105?u=https%3A%2F%2Fwww.greenmangamingbundles.com%2Fbundles%2Ftripwire-interactive-mayhem-combat-bundle%2F" target="_blank" rel="noopener noreferrer">Tripwire Interactive: Mayhem &amp; Combat Bundle</a></h3><div class="window">截止 2026-12-09 02:00<span class="timer" data-countdown-target="1796752800000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 10天 23:28:36</span></div>
+        <h3><a href="https://greenmangaming.sjv.io/c/2545989/3298418/15105?u=https%3A%2F%2Fwww.greenmangamingbundles.com%2Fbundles%2Ftripwire-interactive-mayhem-combat-bundle%2F" target="_blank" rel="noopener noreferrer">Tripwire Interactive: Mayhem &amp; Combat Bundle</a></h3><div class="window">截止 2026-12-09 02:00<span class="timer" data-countdown-target="1796752800000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 10天 23:15:30</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>GreenManGaming</dd></div><div><dt>内容</dt><dd>12 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://greenmangaming.sjv.io/c/2545989/3298418/15105?u=https%3A%2F%2Fwww.greenmangamingbundles.com%2Fbundles%2Ftripwire-interactive-mayhem-combat-bundle%2F" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span><img src="https://hb-prd.imgix.net/product-media/de507d57919d9e3ec2eea740ffccde297ed4291a.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fsurvival-fittest" target="_blank" rel="noopener noreferrer">Humble 15: Survival of the Fittest Bundle</a></h3><div class="window">截止 2026-12-08 13:00<span class="timer" data-countdown-target="1796706047000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 10天 10:29:23</span></div>
+        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fsurvival-fittest" target="_blank" rel="noopener noreferrer">Humble 15: Survival of the Fittest Bundle</a></h3><div class="window">截止 2026-12-08 13:00<span class="timer" data-countdown-target="1796706047000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 10天 10:16:17</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>Humble Bundle</dd></div><div><dt>内容</dt><dd>12 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fsurvival-fittest" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span><img src="https://cdn-ext.fanatical.com/production/product/1280x720/dea286f9-b20e-4872-a9ec-da43fc243dc7.jpeg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://www.awin1.com/cread.php?awinmid=118821&amp;awinaffid=235265&amp;ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fbundle%2Fmovember-charity-bundle-2026" target="_blank" rel="noopener noreferrer">Movember Charity Bundle (2026)</a></h3><div class="window">截止 2026-12-31 00:00<span class="timer" data-countdown-target="1798646400000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 32天 21:28:36</span></div>
+        <h3><a href="https://www.awin1.com/cread.php?awinmid=118821&amp;awinaffid=235265&amp;ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fbundle%2Fmovember-charity-bundle-2026" target="_blank" rel="noopener noreferrer">Movember Charity Bundle (2026)</a></h3><div class="window">截止 2026-12-31 00:00<span class="timer" data-countdown-target="1798646400000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 32天 21:15:30</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>Fanatical</dd></div><div><dt>内容</dt><dd>12 款游戏</dd></div></dl>
         <div class="offer-foot"><a class="store-link" href="https://www.awin1.com/cread.php?awinmid=118821&amp;awinaffid=235265&amp;ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fbundle%2Fmovember-charity-bundle-2026" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="itad"><span>ITAD</span><img src="https://hb-prd.imgix.net/product-media/58d1db3013c3993e22ffff373bbd12e578a807d8.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition bundle">组合包</span><span><a href="https://isthereanydeal.com/" target="_blank" rel="noopener noreferrer">IsThereAnyDeal</a></span></div>
-        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fseriously-unserious-collection" target="_blank" rel="noopener noreferrer">Seriously Unserious Collection Bundle</a></h3><div class="window">截止 2026-12-05 13:00<span class="timer" data-countdown-target="1796446851000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 7天 10:29:27</span></div>
+        <h3><a href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fseriously-unserious-collection" target="_blank" rel="noopener noreferrer">Seriously Unserious Collection Bundle</a></h3><div class="window">截止 2026-12-05 13:00<span class="timer" data-countdown-target="1796446851000" data-countdown-prefix="剩余" data-countdown-finished="已过截止时间">剩余 7天 10:16:21</span></div>
         <dl class="facts"><div><dt>商店</dt><dd>Humble Bundle</dd></div><div><dt>内容</dt><dd>13 款游戏</dd></div></dl>
-        <div class="offer-foot"><a class="store-link" href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fseriously-unserious-collection" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article></section></div><div class="epic-freebies__panel hidden" id="free-panel-gamerpower" role="tabpanel" aria-labelledby="tab-gamerpower" data-panel="gamerpower"><div class="panel-source"><strong>跨平台赠送</strong><div class="source"><span>已更新 2026-11-28 02:31</span><a href="https://www.gamerpower.com/" target="_blank" rel="noopener noreferrer">GamerPower ↗</a><a href="https://www.gamerpower.com/giveaways" target="_blank" rel="noopener noreferrer">数据来源 ↗</a></div></div><section class="offer-group"><header><h2>跨平台赠送活动<small>14 项</small></h2><p>GamerPower 收录的完整游戏赠送。区服、账号和剩余兑换码数量以活动页为准。</p></header><article class="offer">
+        <div class="offer-foot"><a class="store-link" href="https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fseriously-unserious-collection" target="_blank" rel="noopener noreferrer">查看礼包<span aria-hidden="true"> ↗</span></a></div></div></article></section></div><div class="epic-freebies__panel hidden" id="free-panel-gamerpower" role="tabpanel" aria-labelledby="tab-gamerpower" data-panel="gamerpower"><div class="panel-source"><strong>跨平台赠送</strong><div class="source"><span>已更新 2026-11-28 02:44</span><a href="https://www.gamerpower.com/" target="_blank" rel="noopener noreferrer">GamerPower ↗</a><a href="https://www.gamerpower.com/giveaways" target="_blank" rel="noopener noreferrer">数据来源 ↗</a></div></div><section class="offer-group"><header><h2>跨平台赠送活动<small>13 项</small></h2><p>GamerPower 收录的完整游戏赠送。区服、账号和剩余兑换码数量以活动页为准。</p></header><article class="offer">
         <div class="art" aria-hidden="true" data-platform="gamerpower"><span>GP</span><img src="https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition available">赠送活动</span><span>GamerPower</span></div>
         <h3><a href="https://www.gamerpower.com/mysterious-house-pc-giveaway" target="_blank" rel="noopener noreferrer">Mysterious House (IndieGala) Giveaway</a></h3><div class="window">截止时间未公布</div><p class="description">Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.</p>
         <dl class="facts"><div><dt>参考价值</dt><dd>$0.99</dd></div><div><dt>设备</dt><dd>PC, DRM-Free</dd></div></dl>
         <div class="offer-foot"><details class="more"><summary>领取步骤与资料</summary><dl class="facts"><div><dt>领取步骤</dt><dd>1. Click the button to visit the giveaway page. 2. Login into your free IndieGala account. 3. Scroll down and click the &quot;Add to Your Library&quot; button to add the game to your library. 4. Go to &quot;My Library&quot; to find your game.</dd></div></dl></details><a class="store-link" href="https://www.gamerpower.com/mysterious-house-pc-giveaway" target="_blank" rel="noopener noreferrer">查看领取条件<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
-        <div class="art" aria-hidden="true" data-platform="gamerpower"><span>GP</span><img src="https://www.gamerpower.com/offers/1b/6b0969de22e37.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
-        <div class="offer-copy"><div class="offer-byline"><span class="condition available">赠送活动</span><span>GamerPower</span></div>
-        <h3><a href="https://www.gamerpower.com/dead-age-2-gog-giveaway" target="_blank" rel="noopener noreferrer">Dead Age 2 (GOG) Giveaway</a></h3><div class="window">截止 2026-11-30 14:40:09（来源未注明时区）</div><p class="description">Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat…</p>
-        <dl class="facts"><div><dt>参考价值</dt><dd>$17.99</dd></div><div><dt>设备</dt><dd>PC, GOG, DRM-Free</dd></div></dl>
-        <div class="offer-foot"><details class="more"><summary>领取步骤与资料</summary><dl class="facts"><div><dt>完整简介</dt><dd>Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat and survival all in one.</dd></div><div><dt>领取步骤</dt><dd>1. Click the &quot;Go to giveaway&quot; green button and you will be redirected to the GOG home page 2. Scroll down until you find the game banner. 3. Click the &quot;Get it Free&quot; button and login into your GOG account to unlock the game.</dd></div></dl></details><a class="store-link" href="https://www.gamerpower.com/dead-age-2-gog-giveaway" target="_blank" rel="noopener noreferrer">查看领取条件<span aria-hidden="true"> ↗</span></a></div></div></article><article class="offer">
         <div class="art" aria-hidden="true" data-platform="gamerpower"><span>GP</span><img src="https://www.gamerpower.com/offers/1b/6b085c2f77be3.jpg" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth > this.naturalHeight * 1.35){this.parentElement.classList.add(&quot;wide&quot;);this.parentElement.style.setProperty(&quot;--art-image&quot;, &quot;url(&quot; + JSON.stringify(this.currentSrc) + &quot;)&quot;);}" onerror="this.hidden=true"></div>
         <div class="offer-copy"><div class="offer-byline"><span class="condition available">赠送活动</span><span>GamerPower</span></div>
         <h3><a href="https://www.gamerpower.com/a-tiny-sticker-tale-mobile-giveaway" target="_blank" rel="noopener noreferrer">A Tiny Sticker Tale (Mobile) Giveaway</a></h3><div class="window">截止 2026-12-03 23:59:00（来源未注明时区）</div><p class="description">A Tiny Sticker Tale (Mobile version) is free until December 3 on the Epic Games Store App for iPhone, iPad, and Android. Note: May not…</p>
@@ -1044,9 +1061,138 @@ footer a {
                         s.async = true; s.referrerPolicy = 'no-referrer-when-downgrade'; l.parentNode.insertBefore(s, l);
                         })({})
                         </script></div></main>
-<footer class="wrap"><span>GBTGAME</span><a href="https://github.com/nodesire7/">Nodesire7</a><a href="mailto:amocnfk@gmail.com">联系作者</a><a href="https://github.com/nodesire7/FreeGame-info">项目仓库</a><a href="history/date.db">历史数据库</a><a href="白嫖信息.json">本期 JSON</a><a href="history/records/20261128022847白嫖信息.webp">本期归档图</a></footer>
-<script type="application/json" id="share-payload">{"generatedAtDisplay": "2026-11-28 02:31", "generatedAtTimestamp": 1795804283761, "totalItems": 21, "suggestedFileName": "GBTGame限免拼图-20261128-0231.webp", "sections": [{"title": "EPIC 正在免费", "items": [{"title": "Bread and Fred", "primary": "剩余 5天 21:28:36", "secondary": "截止：12月04日 00:00", "tertiary": "原价 47.00 · 发行 Atari", "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.", "coverUrl": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-pr4o2.jpg"}, {"title": "Contractor: The Clean Up Part II", "primary": "剩余 4天 15:28:36", "secondary": "截止：12月02日 18:00", "tertiary": "原价 19.99 CNY", "description": "Epic Game Store 限时免费", "coverUrl": "https://assets.isthereanydeal.com/019f62ea-4de4-734f-ac26-d94cb55fef39/banner600.png?t=1784223611"}]}, {"title": "EPIC 即将免费", "items": [{"title": "Strange Antiquities", "primary": "距离开放还剩 5天 21:28:36", "secondary": "限免窗口：12月04日 00:00 - 12月11日 00:00", "tertiary": "原价 56.00 · 发行 Iceberg Interactive", "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.", "coverUrl": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png"}]}, {"title": "Steam 限免精选", "items": [{"title": "Vertical Drop Heroes HD Steam Key Giveaway", "primary": "站外领取 · Steam 激活", "secondary": "GamerPower", "tertiary": "PC, Steam", "description": "Claim your free Vertical Drop Heroes HD Steam key via Fanatical and keep this Steam game forever! Vertical Drop Heroes is a 2d procedural platformer RPG with roguelike elements. Don´t miss it!", "coverUrl": "https://www.gamerpower.com/offers/1b/6b0967296e680.jpg"}, {"title": "Dwarven Realms (Steam) Key Giveaway", "primary": "站外领取 · Steam 激活", "secondary": "GamerPower", "tertiary": "PC, Steam", "description": "Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please note this Steam Key giveaway requires 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP daily for free.", "coverUrl": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg"}]}, {"title": "PlayStation 会员福利", "items": [{"title": "Dead Island 2", "primary": "PS Plus 会员福利", "secondary": "", "tertiary": "平台 ['PS4', 'PS5']", "description": "制作创意十足的丧尸屠戮武器，对抗占领洛杉矶的尸潮，您可以独自战斗，也可以与朋友在线联机。", "coverUrl": "https://gmedia.playstation.com/is/image/SIEPDC/dead-island-screenshot-04-en-21nov22"}, {"title": "Tomb Raider IV-VI Remastered", "primary": "PS Plus 会员福利", "secondary": "", "tertiary": "平台 ['PS4', 'PS5']", "description": "在三款重制版《Tomb Raider》冒险游戏《The Last Revelation》、《Chronicles》和《The Angel of Darkness》中，揭开劳拉·克劳馥特过去的秘密。", "coverUrl": "https://gmedia.playstation.com/is/image/SIEPDC/tomb-raider-iv-vi-remastered-screenshot-01-en-141026"}, {"title": "怪物火车2", "primary": "PS Plus 会员福利", "secondary": "", "tertiary": "平台 ['PS5']", "description": "在这款策略卡牌构建游戏中，带领天使与恶魔氏族登上新打造的火车，为拯救世界而战。", "coverUrl": "https://gmedia.playstation.com/is/image/SIEPDC/monster-train-2-screenshot-01-en-261026"}]}, {"title": "ITAD Other 100% OFF", "type": "itad", "items": [{"title": "Stellar End Demo Version", "primary": "时间待定", "secondary": "来自 Humble Store", "tertiary": "-100% OFF · 平台 Windows", "description": "", "coverUrl": "", "store": "Humble Store", "gameCount": 0}]}, {"title": "ITAD Bundles", "items": [{"title": "Holiday Encore 2026: Arc Systems Works: Evo Collection", "primary": "剩余 2 天 22:29:12", "secondary": "来自 Humble Bundle", "tertiary": "9 款 · Humble Bundle", "description": "", "coverUrl": "https://hb-prd.imgix.net/product-media/a7f3fa91dc1cac29c133ce43665dc07f90c8fdf4.png", "store": "Humble Bundle", "gameCount": 9}, {"title": "Creator Day & Black Friday 2026", "primary": "剩余 13 天 22:25:25", "secondary": "来自 Itch.io", "tertiary": "3 款 · Itch.io", "description": "", "coverUrl": "", "store": "Itch.io", "gameCount": 3}, {"title": "Build Your Own Boomer Shooter Bundle", "primary": "剩余 15 天 20:28:37", "secondary": "来自 Fanatical", "tertiary": "30 款 · Fanatical", "description": "", "coverUrl": "", "store": "Fanatical", "gameCount": 30}, {"title": "Builder's Blueprint Bundle", "primary": "剩余 19 天 10:28:46", "secondary": "来自 Humble Bundle", "tertiary": "9 款 · Humble Bundle", "description": "", "coverUrl": "https://hb-prd.imgix.net/product-media/7e7d4f8a4a7d60b09d9b0e531a17e852ff825952.jpg", "store": "Humble Bundle", "gameCount": 9}]}, {"title": "Xbox 活动", "items": [{"title": "Arkheron (Game Preview)", "primary": "Game Pass Ultimate 会员可玩", "secondary": "平台 Xbox", "tertiary": "发行 Bonfire Studios · 平台 Xbox", "description": "《Arkheron》是一款快節奏的團隊 PvP 遊戲，物品會賦予你強大的能力。組合這些能力，憑藉技術與創意智取敵對隊伍，一路登上高塔。每一局都在考驗你的應變與生存能力，促使你精通全新的組合。", "coverUrl": "https://store-images.s-microsoft.com/image/apps.26633.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.2fde4c71-985a-4bc8-abf0-feb15e7535f6"}, {"title": "Sniper Ghost Warrior Contracts 2", "primary": "Game Pass Ultimate 会员可玩", "secondary": "平台 Xbox", "tertiary": "发行 CI Games · 平台 Xbox", "description": "前所未有的遠程射擊。《Sniper Ghost Warrior Contracts 2》將為粉絲們推出戲劇性的單人戰役模式，你將賭上一切潛入敵方領域。", "coverUrl": "https://store-images.s-microsoft.com/image/apps.26838.14403486953530579.8b4d5859-c0ba-42f4-a4b1-7157a546eaa8.89013b87-c493-4a18-9bd4-700b28776012"}, {"title": "汪汪隊立大功：恐龍世界", "primary": "Game Pass Ultimate 会员可玩", "secondary": "平台 Xbox", "tertiary": "发行 Outright Games Ltd. · 平台 Xbox", "description": "跟著汪汪隊和樂樂到恐龍島。打造威猛外型和玩小遊戲。", "coverUrl": "https://store-images.s-microsoft.com/image/apps.23698.14003155671712527.e2286374-c296-44cb-8b6c-1bb5b97b583a.6e26181c-b9e8-4402-8d4b-77f3dcadcd79"}, {"title": "Grabbed by the Ghoulies™ 《鬼屋大冒險》", "primary": "Game Pass Ultimate 会员可玩", "secondary": "平台 Xbox", "tertiary": "发行 Microsoft · 平台 Xbox", "description": "遊戲進行警示：本遊戲已通過完整測試，可在 Xbox 360 主機上順利進行。不過，有時候您可能會在音訊/視訊方面碰到一些小問題。如需詳細資訊，請參閱 www.xbox.com/xboxoriginals。 在遊戲中玩家將化身年輕的 Cooper，任務是營救出被惡鬼抓走的女友。玩家將要冒險通過一個既鬧鬼又令人毛骨悚然的古屋，並與各式各樣的妖怪搏鬥！您需要躲避沿路上各種的詭計、陷阱、以及突如其來的驚嚇。 本遊戲無法退款。如需詳細資訊，請參閱 www.xbox.com/live/accounts。", "coverUrl": "https://store-images.s-microsoft.com/image/apps.59433.70863828853700397.56ab1f4a-a316-4055-8172-52200337d56f.d0e37ded-a86f-4757-9ed4-1f68d310e177"}]}, {"title": "GamerPower 跨平台赠送", "items": [{"title": "Mysterious House (IndieGala) Giveaway", "primary": "赠送活动", "secondary": "PC, DRM-Free", "tertiary": "领取条件见活动页", "description": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.", "coverUrl": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg"}, {"title": "Dead Age 2 (GOG) Giveaway", "primary": "赠送活动", "secondary": "PC, GOG, DRM-Free", "tertiary": "领取条件见活动页", "description": "Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat and survival all in one.", "coverUrl": "https://www.gamerpower.com/offers/1b/6b0969de22e37.jpg"}, {"title": "A Tiny Sticker Tale (Mobile) Giveaway", "primary": "赠送活动", "secondary": "Android, iOS", "tertiary": "领取条件见活动页", "description": "A Tiny Sticker Tale (Mobile version) is free until December 3 on the Epic Games Store App for iPhone, iPad, and Android. Note: May not be available in all regions.", "coverUrl": "https://www.gamerpower.com/offers/1b/6b085c2f77be3.jpg"}, {"title": "Bread and Fred (Epic Games) Giveaway", "primary": "赠送活动", "secondary": "PC, Epic Games Store", "tertiary": "领取条件见活动页", "description": "The mountain awaits you! Claim Bread and Fred for free via Epic Games Store! Bread and Fred is a cute 2d co-op platformer where two players must cooperate to climb to the top of a snowy mountain.", "coverUrl": "https://www.gamerpower.com/offers/1b/6b0857f437cbd.jpg"}]}], "config": {"width": 1080, "padding": 48, "titleBlockHeight": 200, "sectionGap": 64, "cardHeight": 180, "cardGap": 16, "cardRadius": 0, "cardInset": 16, "coverWidth": 200, "coverRadius": 0, "fontWeights": {"light": 300, "regular": 400, "semibold": 600, "bold": 900}, "fontFamily": "\"Noto Sans SC\",\"Microsoft YaHei\",\"PingFang SC\",\"Heiti SC\",sans-serif", "qrSize": 100, "qrMargin": 6}}</script>
-<script data-cfasync="false">(function() {
+<footer class="wrap"><span>GBTGAME</span><a href="https://github.com/nodesire7/">Nodesire7</a><a href="mailto:amocnfk@gmail.com">联系作者</a><a href="https://github.com/nodesire7/FreeGame-info">项目仓库</a><a href="history/date.db">历史数据库</a><a href="白嫖信息.json">本期 JSON</a><a href="history/records/20261128024419-cards.webp">本期归档图</a></footer>
+<script type="application/json" id="share-payload">{"logo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA3dpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDkuMC1jMDAxIDc5LjE0ZWNiNDJmMmMsIDIwMjMvMDEvMTMtMTI6MjU6NDQgICAgICAgICI+IDxyZGY6UkRGIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+IDxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIiB4bWxuczpzdFJlZj0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL3NUeXBlL1Jlc291cmNlUmVmIyIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InhtcC5kaWQ6MTJjYjk3ZGEtN2VmOC1lNTQ0LTg1OTAtYjc5MTk5NTEwYTI3IiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOjk2RTFERjlCQ0JFNjExRUQ4QkRFOTc4RDBBN0E2Njc5IiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjk2RTFERjlBQ0JFNjExRUQ4QkRFOTc4RDBBN0E2Njc5IiB4bXA6Q3JlYXRvclRvb2w9IkFkb2JlIFBob3Rvc2hvcCAyNC4yIChXaW5kb3dzKSI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOmQ1ZGIxMWVhLTFkYzItZGY0Ny04NTAwLTk1NWUyMTc5Y2U3ZSIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDoxMmNiOTdkYS03ZWY4LWU1NDQtODU5MC1iNzkxOTk1MTBhMjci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", "qrImage": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAXIAAAFyAQAAAADAX2ykAAACeElEQVR4nO2aS47cMAxEi7EBL2UgB8hRpBvkTHOk3EC+kbRswEZlQardPR9gBlF72gG1cH/0FgQIUsWyhPjKWn58CQecd95555133vmPeLE1QlIVkYRNJNURQG176cB4nO/MR5JkAfgyD+SLTKq7JGEgSfKef3Q8znfiR/usMxD/AIJQILHMguXXRQAAAgzrQfE4/1ieuYoAGMhcJzJ/czzOd+ZjGYhl3uRJ4nG+Cx+otSopXASRKxALIAkAyfU1/+h4nO/KLyIiMgNAnQjUiZJ0a1P5fGw8znfiVV/tJiWXeQCATewR7g3MZ4vf+c/w+6wLhIvokJSV2ASoIyQdGI/zvfhr/a4QBEIQ2tbyex11cEK4eH8+Jw/aWmEFG1YVVKaqAglgoFog+dnid/5T/CITTUTXiVjmwbIKbMIcrtl/0vid/2ip+Rh1AhpoBRtWIHKFepaGeP2el68TSV4EsWxCqslh8y9MTh8Zj/Ndec2liuiJWKT50gikJO3UB8bjfCfemq915fYSiQXqX9m3JsK8P5+Nb/m9WSatVD9rkv38PTfPrBNQU1X5FVXdnzwpf1O/2ppzK12diliapvb6PSN/629YVkl92CE88GZ5fk/GX/XVftau2H/aUk/L83s+Hrxf5mpcNXWk+5Pn5/f7kzfzr9ZvHdHcrePicb4Xbz5GzABQf4KosPt19urIUstj4nG+L9+G24KmpUoT0XmHguurk/Lje3/asBuKXZdFFa/f/4OXFEjEsonK6Qzo+SvpW+Jx/t/4W/OR1/7MMugQbJD357Py9/7zwDdD8N2k5Pk9G//m/qT90BeC3Hf9/HXeeeedd975bvxfqpPdRSqdnwgAAAAASUVORK5CYII=", "generatedAtDisplay": "2026-11-28 02:44", "sections": [{"title": "Epic Games · 本期限免", "items": [{"title": "Bread and Fred", "platform": "Epic", "primary": "限时领取 · Epic Games", "secondary": "开放 2026-11-27 00:00　截止 2026-12-04 00:00", "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy…", "coverUrl": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-pr4o2.jpg"}, {"title": "Contractor: The Clean Up Part II", "platform": "Epic", "primary": "零元优惠 · IsThereAnyDeal", "secondary": "截止 2026-12-02 18:00", "description": "Epic Game Store 限时免费", "coverUrl": "https://assets.isthereanydeal.com/019f62ea-4de4-734f-ac26-d94cb55fef39/banner600.png?t=1784223611"}]}, {"title": "Epic Games · 即将开放", "items": [{"title": "Strange Antiquities", "platform": "Epic", "primary": "活动预告 · Epic Games", "secondary": "开放 2026-12-04 00:00　截止 2026-12-11 00:00", "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice…", "coverUrl": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png"}]}, {"title": "站外领取 · Steam 激活", "items": [{"title": "Vertical Drop Heroes HD Steam Key Giveaway", "platform": "Steam", "primary": "站外赠送 · GamerPower", "secondary": "截止 2026-11-28 23:59:00（来源未注明时区）", "description": "Claim your free Vertical Drop Heroes HD Steam key via Fanatical and keep this Steam game forever! Vertical Drop Heroes is a 2d…", "coverUrl": "https://www.gamerpower.com/offers/1b/6b0967296e680.jpg"}, {"title": "Dwarven Realms (Steam) Key Giveaway", "platform": "Steam", "primary": "站外赠送 · GamerPower", "secondary": "截止时间未公布", "description": "Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please…", "coverUrl": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg"}]}, {"title": "PlayStation 活动", "items": [{"title": "Dead Island 2", "platform": "PS Plus", "primary": "会员游戏 · PlayStation", "secondary": "截止时间未公布", "description": "制作创意十足的丧尸屠戮武器，对抗占领洛杉矶的尸潮，您可以独自战斗，也可以与朋友在线联机。", "coverUrl": "https://gmedia.playstation.com/is/image/SIEPDC/dead-island-screenshot-04-en-21nov22"}, {"title": "Tomb Raider IV-VI Remastered", "platform": "PS Plus", "primary": "会员游戏 · PlayStation", "secondary": "截止时间未公布", "description": "在三款重制版《Tomb Raider》冒险游戏《The Last Revelation》、《Chronicles》和《The Angel of Darkness》中，揭开劳拉·克劳馥特过去的秘密。", "coverUrl": "https://gmedia.playstation.com/is/image/SIEPDC/tomb-raider-iv-vi-remastered-screenshot-01-en-141026"}, {"title": "怪物火车2", "platform": "PS Plus", "primary": "会员游戏 · PlayStation", "secondary": "截止时间未公布", "description": "在这款策略卡牌构建游戏中，带领天使与恶魔氏族登上新打造的火车，为拯救世界而战。", "coverUrl": "https://gmedia.playstation.com/is/image/SIEPDC/monster-train-2-screenshot-01-en-261026"}]}, {"title": "GOG 商店限免", "items": [{"title": "Dead Age 2", "platform": "GOG", "primary": "首页赠送 · GamerPower", "secondary": "截止 2026-11-30 22:00", "description": "Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat…", "coverUrl": "https://images.gog-statics.com/598e417b19d737ce12af0e2c5136cd420d502d760d3cceac7d2cb71afb4e37c9.jpg"}]}, {"title": "Xbox 活动", "items": [{"title": "Arkheron (Game Preview)", "platform": "Xbox", "primary": "会员游戏 · Xbox", "secondary": "离库时间未公布", "description": "《Arkheron》是一款快節奏的團隊 PvP 遊戲，物品會賦予你強大的能力。組合這些能力，憑藉技術與創意智取敵對隊伍，一路登上高塔。每一局都在考驗你的應變與生存能力，促使你精通全新的組合。", "coverUrl": "https://store-images.s-microsoft.com/image/apps.26633.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.2fde4c71-985a-4bc8-abf0-feb15e7535f6"}, {"title": "Sniper Ghost Warrior Contracts 2", "platform": "Xbox", "primary": "会员游戏 · Xbox", "secondary": "离库时间未公布", "description": "前所未有的遠程射擊。《Sniper Ghost Warrior Contracts 2》將為粉絲們推出戲劇性的單人戰役模式，你將賭上一切潛入敵方領域。", "coverUrl": "https://store-images.s-microsoft.com/image/apps.26838.14403486953530579.8b4d5859-c0ba-42f4-a4b1-7157a546eaa8.89013b87-c493-4a18-9bd4-700b28776012"}, {"title": "汪汪隊立大功：恐龍世界", "platform": "Xbox", "primary": "会员游戏 · Xbox", "secondary": "离库时间未公布", "description": "跟著汪汪隊和樂樂到恐龍島。打造威猛外型和玩小遊戲。", "coverUrl": "https://store-images.s-microsoft.com/image/apps.23698.14003155671712527.e2286374-c296-44cb-8b6c-1bb5b97b583a.6e26181c-b9e8-4402-8d4b-77f3dcadcd79"}, {"title": "Grabbed by the Ghoulies™ 《鬼屋大冒險》", "platform": "Xbox", "primary": "会员游戏 · Xbox", "secondary": "离库时间未公布", "description": "遊戲進行警示：本遊戲已通過完整測試，可在 Xbox 360 主機上順利進行。不過，有時候您可能會在音訊/視訊方面碰到一些小問題。如需詳細資訊，請參閱 www.xbox.com/xboxoriginals。 在遊戲中玩家將化身年輕的 Cooper，任務是營救出被惡鬼抓走的…", "coverUrl": "https://store-images.s-microsoft.com/image/apps.59433.70863828853700397.56ab1f4a-a316-4055-8172-52200337d56f.d0e37ded-a86f-4757-9ed4-1f68d310e177"}]}, {"title": "ITAD · 零元折扣", "items": [{"title": "Stellar End Demo Version", "platform": "ITAD", "primary": "零元优惠 · IsThereAnyDeal", "secondary": "截止时间未公布", "description": "", "coverUrl": ""}]}, {"title": "ITAD · 游戏礼包与慈善包", "items": [{"title": "Holiday Encore 2026: Arc Systems Works: Evo Collection", "platform": "ITAD", "primary": "组合包 · IsThereAnyDeal", "secondary": "截止 2026-12-01 01:00", "description": "", "coverUrl": "https://hb-prd.imgix.net/product-media/a7f3fa91dc1cac29c133ce43665dc07f90c8fdf4.png"}, {"title": "Creator Day & Black Friday 2026", "platform": "ITAD", "primary": "组合包 · IsThereAnyDeal", "secondary": "截止 2026-12-12 00:56", "description": "", "coverUrl": ""}, {"title": "Build Your Own Boomer Shooter Bundle", "platform": "ITAD", "primary": "组合包 · IsThereAnyDeal", "secondary": "截止 2026-12-13 23:00", "description": "", "coverUrl": ""}, {"title": "Builder's Blueprint Bundle", "platform": "ITAD", "primary": "组合包 · IsThereAnyDeal", "secondary": "截止 2026-12-17 13:00", "description": "", "coverUrl": "https://hb-prd.imgix.net/product-media/7e7d4f8a4a7d60b09d9b0e531a17e852ff825952.jpg"}]}, {"title": "跨平台赠送活动", "items": [{"title": "Mysterious House (IndieGala) Giveaway", "platform": "GP", "primary": "赠送活动 · GamerPower", "secondary": "截止时间未公布", "description": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.", "coverUrl": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg"}, {"title": "A Tiny Sticker Tale (Mobile) Giveaway", "platform": "GP", "primary": "赠送活动 · GamerPower", "secondary": "截止 2026-12-03 23:59:00（来源未注明时区）", "description": "A Tiny Sticker Tale (Mobile version) is free until December 3 on the Epic Games Store App for iPhone, iPad, and Android. Note: May not…", "coverUrl": "https://www.gamerpower.com/offers/1b/6b085c2f77be3.jpg"}, {"title": "Bread and Fred (Epic Games) Giveaway", "platform": "GP", "primary": "赠送活动 · GamerPower", "secondary": "截止 2026-12-03 23:59:00（来源未注明时区）", "description": "The mountain awaits you! Claim Bread and Fred for free via Epic Games Store! Bread and Fred is a cute 2d co-op platformer where two…", "coverUrl": "https://www.gamerpower.com/offers/1b/6b0857f437cbd.jpg"}, {"title": "Contractor: The Clean Up Part 2 (Epic Games) Giveaway", "platform": "GP", "primary": "赠送活动 · GamerPower", "secondary": "截止 2026-12-02 23:59:00（来源未注明时区）", "description": "Score Contractor: The Clean Up Part 2 for free via Epic Games Store! Take control of a powerful loader and clear construction sites…", "coverUrl": "https://www.gamerpower.com/offers/1b/6afc554f06761.jpg"}]}], "totalItems": 22, "suggestedFileName": "游戏活动速报-2026-11-28-0244.webp"}</script>
+<script data-cfasync="false">// Draw in the website's CSS pixels, then export at 2× for sharing.
+async function renderGamePoster(payload) {
+    const css = getComputedStyle(document.documentElement);
+    const token = name => css.getPropertyValue('--' + name).trim();
+    const number = name => parseFloat(token(name));
+    const width = 620, margin = number('space-6'), gap = number('space-3');
+    const inset = number('space-3'), posterWidth = 76, posterHeight = 114;
+    const ink = token('ink'), muted = token('muted'), accent = token('accent');
+    const canvas = document.createElement('canvas');
+    const ctx = canvas.getContext('2d');
+    const font = (size, weight = 400, family = token('body-font')) => weight + ' ' + size + 'px ' + family;
+
+    function lines(value, maxWidth, limit) {
+        const result = [];
+        let line = '';
+        const words = String(value || '').trim().match(/[a-zA-Z0-9]+|[^a-zA-Z0-9]/gu) || [];
+        for (const word of words) {
+            const chunks = ctx.measureText(word).width > maxWidth ? Array.from(word) : [word];
+            for (const chunk of chunks) {
+                if (line && ctx.measureText(line + chunk).width > maxWidth) {
+                    result.push(line.trim());
+                    if (result.length === limit) {
+                        let last = result.pop();
+                        while (last && ctx.measureText(last + '…').width > maxWidth) last = last.slice(0, -1);
+                        return [...result, last.trimEnd() + '…'];
+                    }
+                    line = '';
+                }
+                line += line ? chunk : chunk.trimStart();
+            }
+        }
+        if (line.trim()) result.push(line.trim());
+        return result;
+    }
+    function write(value, x, y, style, color, maxWidth, maxLines, lineHeight) {
+        ctx.font = style;
+        ctx.fillStyle = color;
+        for (const line of lines(value, maxWidth, maxLines)) {
+            ctx.fillText(line, x, y);
+            y += lineHeight;
+        }
+        return y;
+    }
+    function roundBox(x, y, w, h, radius, color) {
+        ctx.beginPath();
+        ctx.roundRect(x, y, w, h, radius);
+        ctx.fillStyle = color;
+        ctx.fill();
+    }
+    function load(url) {
+        return new Promise(resolve => {
+            if (!url) return resolve(null);
+            const img = new Image();
+            img.crossOrigin = 'anonymous';
+            const timer = setTimeout(() => resolve(null), 7000);
+            img.onload = () => { clearTimeout(timer); resolve(img); };
+            img.onerror = () => { clearTimeout(timer); resolve(null); };
+            img.src = url;
+        });
+    }
+    const cache = new Map();
+    for (const section of payload.sections) {
+        for (const item of section.items) {
+            if (!cache.has(item.coverUrl)) cache.set(item.coverUrl, load(item.coverUrl));
+        }
+    }
+    const qr = await load(payload.qrImage);
+    const mark = await load(payload.logo);
+    const cardWidth = width - margin * 2;
+    const textWidth = cardWidth - inset * 2 - posterWidth - gap;
+    function cardText(item, x, y) {
+        y = write(item.primary, x, y, font(number('type-meta'), 650), accent, textWidth, 1, 19);
+        y = write(item.title, x, y + 3, font(number('type-card'), 700), ink, textWidth, 3, 26);
+        y = write(item.secondary, x, y + 4, font(number('type-meta')), muted, textWidth, 2, 19);
+        return write(item.description || item.tertiary, x, y + 4, font(number('type-body')), ink, textWidth, 2, 21);
+    }
+    // Measure with exactly the same wrapping used when drawing.
+    const sections = payload.sections.map(section => ({
+        ...section, heights: section.items.map(item => Math.max(posterHeight, cardText(item, 0, 0)) + inset * 2)
+    }));
+    const start = 130, sectionHead = 38, sectionGap = number('space-6'), footer = 105;
+    const contentHeight = sections.reduce((total, section) => total + sectionHead + sectionGap +
+        section.heights.reduce((sum, h) => sum + h + gap, 0), start);
+    const height = contentHeight + footer;
+    const scale = Math.min(2, 16000 / height); // WebP has a 16383-pixel side limit.
+    canvas.width = Math.ceil(width * scale);
+    canvas.height = Math.ceil(height * scale);
+    ctx.scale(scale, scale);
+    ctx.textBaseline = 'top';
+    ctx.fillStyle = token('canvas'); ctx.fillRect(0, 0, width, height);
+    if (mark) ctx.drawImage(mark, margin, 19, 24, 24);
+    write('GBTGAME', margin + (mark ? 32 : 0), 21, font(17, 700), ink, 280, 1, 24);
+    write('白嫖游戏速报', margin, 52, font(34, 700, token('heading-font')), ink, cardWidth, 1, 45);
+    write(payload.generatedAtDisplay + ' 北京时间　精选 ' + payload.totalItems + ' 项活动',
+        margin, 98, font(number('type-meta')), muted, cardWidth, 1, 20);
+    let y = start;
+    for (const section of sections) {
+        write(section.title, margin, y, font(number('type-section'), 700), ink, cardWidth, 1, sectionHead);
+        y += sectionHead;
+        for (const [index, item] of section.items.entries()) {
+            const h = section.heights[index], x = margin + inset, top = y + inset;
+            roundBox(margin, y, cardWidth, h, number('card-radius'), token('paper'));
+            ctx.strokeStyle = token('line'); ctx.stroke();
+            roundBox(x, top, posterWidth, posterHeight, 8, '#23354b');
+            ctx.save(); ctx.clip();
+            const image = await cache.get(item.coverUrl);
+            if (image) {
+                const fit = image.width / image.height > 1.35 ? Math.min : Math.max;
+                const zoom = fit(posterWidth / image.width, posterHeight / image.height);
+                const w = image.width * zoom, h = image.height * zoom;
+                ctx.drawImage(image, x + (posterWidth-w)/2, top + (posterHeight-h)/2, w, h);
+            } else {
+                ctx.fillStyle = '#ffffff'; ctx.font = font(12, 650); ctx.textAlign = 'center';
+                ctx.fillText(item.platform || 'GBTGAME', x + posterWidth/2, top + posterHeight/2 - 7, posterWidth - 8);
+                ctx.textAlign = 'left';
+            }
+            ctx.restore();
+            cardText(item, x + posterWidth + gap, top);
+            y += section.heights[index] + gap;
+        }
+        y += sectionGap;
+    }
+    ctx.fillStyle = token('line'); ctx.fillRect(margin, y, cardWidth, 1);
+    if (qr) ctx.drawImage(qr, width - margin - 80, y + 12, 80, 80);
+    write('查看最新领取活动', margin, y + 26, font(18, 650), ink, cardWidth - 90, 1, 25);
+    write('gameinfo.gbtgame.me', margin, y + 53, font(number('type-body')), accent, cardWidth - 90, 1, 20);
+    return canvas;
+}
+
+(function() {
   'use strict';
 
   // =========================
@@ -1159,7 +1305,9 @@ footer a {
         }
       }
 
-      const blob = await renderShareCanvas(payload, null);
+      const canvas = await renderGamePoster(payload);
+      const blob = await new Promise((resolve, reject) => canvas.toBlob(
+        result => result ? resolve(result) : reject(new Error('图片导出失败')), 'image/webp', 0.9));
       await triggerDownload(blob, payload.suggestedFileName);
       button.textContent = '已生成';
       setTimeout(function() {
@@ -1175,464 +1323,6 @@ footer a {
       button.dataset.generating = 'false';
       button.blur();
     }
-  }
-
-  async function renderShareCanvas(payload, qrCodeDataUrl) {
-    const config = payload.config;
-    const sections = payload.sections;
-    const height = measureCanvasHeight(sections, config);
-
-    const canvas = document.createElement('canvas');
-    canvas.width = config.width;
-    canvas.height = height;
-
-    const ctx = canvas.getContext('2d');
-    if (!ctx) {
-      throw new Error('Canvas 2D context is unavailable');
-    }
-
-    ctx.textBaseline = 'top';
-
-    // === BLACK BACKGROUND ===
-    ctx.fillStyle = '#000000';
-    ctx.fillRect(0, 0, config.width, height);
-
-    // === WHITE DOT GRID PATTERN ===
-    const dotSpacing = 28;
-    const dotRadius = 1;
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.15)';
-    for (let x = dotSpacing / 2; x < config.width; x += dotSpacing) {
-      for (let y = dotSpacing / 2; y < height; y += dotSpacing) {
-        ctx.beginPath();
-        ctx.arc(x, y, dotRadius, 0, Math.PI * 2);
-        ctx.fill();
-      }
-    }
-
-    // === TITLE BLOCK ===
-    let cursorY = config.padding;
-
-    // Red bar at top (6px)
-    ctx.fillStyle = '#d10000';
-    ctx.fillRect(0, 0, config.width, 6);
-
-    // White title: "白嫖游戏速报" in bold 52px
-    ctx.fillStyle = '#ffffff';
-    ctx.font = font(config.fontWeights.bold, 52, config.fontFamily);
-    ctx.fillText('白嫖游戏速报', config.padding, cursorY);
-    cursorY += 64;
-
-    // Gray subtitle
-    ctx.fillStyle = '#888888';
-    ctx.font = font(config.fontWeights.regular, 18, config.fontFamily);
-    ctx.fillText('GBTGAME · 游戏活动速报', config.padding, cursorY);
-    cursorY += 28;
-
-    // Timestamp line
-    ctx.fillStyle = '#666666';
-    ctx.font = font(config.fontWeights.light, 14, config.fontFamily);
-    ctx.fillText(
-      'GENERATED: ' + payload.generatedAtDisplay + ' · ' + payload.totalItems + ' ITEMS',
-      config.padding,
-      cursorY,
-    );
-    cursorY = config.padding + config.titleBlockHeight;
-
-    // === SECTIONS ===
-    const cardWidth = config.width - config.padding * 2;
-
-    for (let sectionIndex = 0; sectionIndex < sections.length; sectionIndex += 1) {
-      const section = sections[sectionIndex];
-
-      // Section header: red vertical bar + white uppercase bold
-      ctx.fillStyle = '#d10000';
-      ctx.fillRect(config.padding, cursorY, 4, 40);
-
-      ctx.fillStyle = '#ffffff';
-      ctx.font = font(config.fontWeights.bold, 32, config.fontFamily);
-      ctx.fillText(section.title.toUpperCase(), config.padding + 16, cursorY + 32);
-      cursorY += 56;
-
-      // Draw items
-      for (let itemIndex = 0; itemIndex < section.items.length; itemIndex += 1) {
-        if (itemIndex > 0) {
-          cursorY += config.cardGap;
-        }
-        if (section.type === 'itad') {
-          await drawItadCard(ctx, section.items[itemIndex], config, config.padding, cursorY, cardWidth);
-        } else {
-          await drawCard(ctx, section.items[itemIndex], config, config.padding, cursorY, cardWidth);
-        }
-        cursorY += config.cardHeight;
-      }
-
-      if (sectionIndex !== sections.length - 1) {
-        cursorY += config.sectionGap;
-      }
-    }
-
-    // === FOOTER WITH QR CODE ===
-    const footerHeight = 160;
-    cursorY = height - footerHeight;
-
-    // Black footer bar
-    ctx.fillStyle = '#000000';
-    ctx.fillRect(0, cursorY, config.width, footerHeight);
-
-    // White top border 6px
-    ctx.fillStyle = '#ffffff';
-    ctx.fillRect(0, cursorY, config.width, 6);
-
-    // Red accent bar on left side of footer
-    ctx.fillStyle = '#d10000';
-    ctx.fillRect(0, cursorY, 8, footerHeight);
-
-    // Draw QR code at bottom center
-    if (qrCodeDataUrl) {
-      const qrSize = config.qrSize || 100;
-      const qrX = (config.width - qrSize) / 2;
-      const qrY = cursorY + 16;
-
-      const qrImg = new Image();
-      await new Promise(function(resolve, reject) {
-        qrImg.onload = resolve;
-        qrImg.onerror = reject;
-        qrImg.src = qrCodeDataUrl;
-      });
-      ctx.drawImage(qrImg, qrX, qrY, qrSize, qrSize);
-    }
-
-    // Text below QR
-    const qrSize = config.qrSize || 100;
-    ctx.fillStyle = '#ffffff';
-    ctx.font = font(config.fontWeights.regular, 14, config.fontFamily);
-    ctx.textAlign = 'center';
-    ctx.fillText(
-      '扫描获取最新限免 · GBTGAME.ME',
-      config.width / 2,
-      cursorY + qrSize + 32,
-    );
-    ctx.textAlign = 'left';
-
-    return await new Promise(function(resolve, reject) {
-      canvas.toBlob(
-        function(result) {
-          if (result) {
-            resolve(result);
-          } else {
-            reject(new Error('Failed to export share canvas'));
-          }
-        },
-        'image/png',
-        0.92,
-      );
-    });
-  }
-
-  function measureCanvasHeight(sections, config) {
-    const footerHeight = 160;
-    let total = config.padding * 2 + config.titleBlockHeight;
-    for (let i = 0; i < sections.length; i += 1) {
-      const section = sections[i];
-      total += 56; // section header
-      total += section.items.length * config.cardHeight;
-      if (section.items.length > 1) {
-        total += (section.items.length - 1) * config.cardGap;
-      }
-      if (i !== sections.length - 1) {
-        total += config.sectionGap;
-      }
-    }
-    total += footerHeight;
-    return Math.ceil(total);
-  }
-
-  async function drawCard(ctx, item, config, x, y, width) {
-    // BLACK CARD with WHITE 4px border (NO rounded corners)
-    ctx.fillStyle = '#0a0a0a';
-    ctx.fillRect(x, y, width, config.cardHeight);
-    ctx.strokeStyle = '#ffffff';
-    ctx.lineWidth = 4;
-    ctx.strokeRect(x, y, width, config.cardHeight);
-
-    const coverX = x + config.cardInset;
-    const coverY = y + config.cardInset;
-    const coverHeight = config.cardHeight - config.cardInset * 2;
-    const coverWidth = config.coverWidth;
-
-    // Cover with WHITE 4px border, no radius
-    ctx.strokeStyle = '#ffffff';
-    ctx.lineWidth = 4;
-    ctx.strokeRect(coverX, coverY, coverWidth, coverHeight);
-
-    // Load and draw cover image
-    const coverImage = await loadCover(item.coverUrl);
-    if (coverImage) {
-      const scale = Math.max(
-        coverWidth / coverImage.width,
-        coverHeight / coverImage.height,
-      );
-      const drawWidth = coverImage.width * scale;
-      const drawHeight = coverImage.height * scale;
-      const dx = coverX + (coverWidth - drawWidth) / 2;
-      const dy = coverY + (coverHeight - drawHeight) / 2;
-      ctx.save();
-      ctx.beginPath();
-      ctx.rect(coverX, coverY, coverWidth, coverHeight);
-      ctx.clip();
-      ctx.drawImage(coverImage, dx, dy, drawWidth, drawHeight);
-      ctx.restore();
-    } else {
-      ctx.fillStyle = '#1a1a1a';
-      ctx.fillRect(coverX, coverY, coverWidth, coverHeight);
-      ctx.fillStyle = '#444444';
-      ctx.font = font(config.fontWeights.regular, 14, config.fontFamily);
-      ctx.textAlign = 'center';
-      ctx.fillText('NO IMAGE', coverX + coverWidth / 2, coverY + coverHeight / 2);
-      ctx.textAlign = 'left';
-    }
-
-    // Content area (right side, 60%)
-    const textX = coverX + coverWidth + config.cardInset;
-    const textWidth = x + width - config.cardInset - textX;
-    let cursorY = y + config.cardInset;
-
-    // Title: white bold italic 22px uppercase
-    ctx.fillStyle = '#ffffff';
-    ctx.font = font(config.fontWeights.bold, 22, config.fontFamily);
-    ctx.fillText(item.title.toUpperCase(), textX, cursorY);
-    cursorY += 30;
-
-    // Description: gray 14px, max 2 lines
-    if (item.description) {
-      cursorY = drawWrappedText(ctx, item.description, {
-        x: textX,
-        y: cursorY,
-        width: textWidth,
-        lineHeight: 20,
-        font: font(config.fontWeights.regular, 14, config.fontFamily),
-        color: '#888888',
-        maxLines: 2,
-      });
-      cursorY += 4;
-    }
-
-    // Price tag: red background #d10000 with white text
-    if (item.tertiary) {
-      const priceText = '原价 ' + item.tertiary;
-      ctx.fillStyle = '#d10000';
-      const priceWidth = ctx.measureText(priceText).width + 16;
-      ctx.fillRect(textX, cursorY, priceWidth, 24);
-      ctx.fillStyle = '#ffffff';
-      ctx.font = font(config.fontWeights.regular, 12, config.fontFamily);
-      ctx.fillText(priceText, textX + 8, cursorY + 16);
-      cursorY += 32;
-    }
-
-    // Timer: red bold italic 20px
-    if (item.primary) {
-      ctx.fillStyle = '#d10000';
-      ctx.font = font(config.fontWeights.bold, 20, config.fontFamily);
-      ctx.fillText(item.primary, textX, cursorY);
-      cursorY += 28;
-    }
-
-    // CTA button: white background, black text
-    const btnText = '立即抢夺';
-    ctx.fillStyle = '#ffffff';
-    const btnWidth = 120;
-    const btnHeight = 32;
-    ctx.fillRect(textX, cursorY, btnWidth, btnHeight);
-    ctx.fillStyle = '#000000';
-    ctx.font = font(config.fontWeights.bold, 14, config.fontFamily);
-    ctx.fillText(btnText, textX + 12, cursorY + 22);
-  }
-
-  async function drawItadCard(ctx, item, config, x, y, width) {
-    // BLACK CARD with WHITE 4px border
-    ctx.fillStyle = '#0a0a0a';
-    ctx.fillRect(x, y, width, config.cardHeight);
-    ctx.strokeStyle = '#ffffff';
-    ctx.lineWidth = 4;
-    ctx.strokeRect(x, y, width, config.cardHeight);
-
-    const coverX = x + config.cardInset;
-    const coverY = y + config.cardInset;
-    const coverHeight = config.cardHeight - config.cardInset * 2;
-    const coverWidth = config.coverWidth;
-
-    ctx.strokeStyle = '#ffffff';
-    ctx.lineWidth = 4;
-    ctx.strokeRect(coverX, coverY, coverWidth, coverHeight);
-
-    const coverImage = await loadCover(item.coverUrl);
-    if (coverImage) {
-      const scale = Math.max(
-        coverWidth / coverImage.width,
-        coverHeight / coverImage.height,
-      );
-      const drawWidth = coverImage.width * scale;
-      const drawHeight = coverImage.height * scale;
-      const dx = coverX + (coverWidth - drawWidth) / 2;
-      const dy = coverY + (coverHeight - drawHeight) / 2;
-      ctx.save();
-      ctx.beginPath();
-      ctx.rect(coverX, coverY, coverWidth, coverHeight);
-      ctx.clip();
-      ctx.drawImage(coverImage, dx, dy, drawWidth, drawHeight);
-      ctx.restore();
-    } else {
-      ctx.fillStyle = '#1a1a1a';
-      ctx.fillRect(coverX, coverY, coverWidth, coverHeight);
-      ctx.fillStyle = '#444444';
-      ctx.font = font(config.fontWeights.regular, 14, config.fontFamily);
-      ctx.textAlign = 'center';
-      ctx.fillText('NO IMAGE', coverX + coverWidth / 2, coverY + coverHeight / 2);
-      ctx.textAlign = 'left';
-    }
-
-    ctx.fillStyle = '#d10000';
-    ctx.font = font(config.fontWeights.bold, 14, config.fontFamily);
-    ctx.fillRect(coverX, y + config.cardHeight - 34, coverWidth, 24);
-    ctx.fillStyle = '#ffffff';
-    ctx.fillText((item.store || 'ITAD').toUpperCase(), coverX + 8, y + config.cardHeight - 26);
-
-    const textX = coverX + coverWidth + config.cardInset;
-    const textWidth = x + width - config.cardInset - textX;
-    let cursorY = y + config.cardInset;
-
-    ctx.fillStyle = '#ffffff';
-    ctx.font = font(config.fontWeights.bold, 18, config.fontFamily);
-    ctx.fillText(item.title.toUpperCase(), textX, cursorY);
-    cursorY += 26;
-
-    if (item.tertiary) {
-      cursorY = drawWrappedText(ctx, item.tertiary, {
-        x: textX,
-        y: cursorY,
-        width: textWidth,
-        lineHeight: 18,
-        font: font(config.fontWeights.regular, 12, config.fontFamily),
-        color: '#888888',
-        maxLines: 2,
-      });
-      cursorY += 6;
-    }
-
-    if (item.primary) {
-      ctx.fillStyle = '#d10000';
-      ctx.font = font(config.fontWeights.bold, 18, config.fontFamily);
-      ctx.fillText(item.primary, textX, cursorY);
-      cursorY += 26;
-    }
-
-    if (item.description) {
-      cursorY = drawWrappedText(ctx, item.description, {
-        x: textX,
-        y: cursorY,
-        width: textWidth,
-        lineHeight: 18,
-        font: font(config.fontWeights.regular, 12, config.fontFamily),
-        color: '#777777',
-        maxLines: 2,
-      });
-      cursorY += 8;
-    }
-
-    const btnText = '立即抢夺';
-    ctx.fillStyle = '#ffffff';
-    const btnWidth = 100;
-    const btnHeight = 28;
-    ctx.fillRect(textX, cursorY, btnWidth, btnHeight);
-    ctx.fillStyle = '#000000';
-    ctx.font = font(config.fontWeights.bold, 12, config.fontFamily);
-    ctx.fillText(btnText, textX + 8, cursorY + 18);
-  }
-
-  async function loadCover(url) {
-    if (!url) {
-      return null;
-    }
-    try {
-      const image = new Image();
-      image.crossOrigin = 'anonymous';
-      image.decoding = 'async';
-      const result = await new Promise(function(resolve, reject) {
-        image.onload = function() {
-          resolve(image);
-        };
-        image.onerror = function() {
-          reject(new Error('Image load failed'));
-        };
-        image.src = url;
-      });
-      return result;
-    } catch (error) {
-      console.debug('Share cover load failed', error);
-      return null;
-    }
-  }
-
-  function drawWrappedText(ctx, text, options) {
-    if (!text) {
-      return options.y;
-    }
-    ctx.font = options.font;
-    ctx.fillStyle = options.color;
-    ctx.textAlign = 'left';
-
-    const lines = wrapText(ctx, text, options.width, options.maxLines);
-    let cursor = options.y;
-    for (let i = 0; i < lines.length; i += 1) {
-      ctx.fillText(lines[i], options.x, cursor);
-      cursor += options.lineHeight;
-    }
-    return cursor;
-  }
-
-  function wrapText(ctx, text, maxWidth, maxLines) {
-    if (!text) {
-      return [];
-    }
-    const normalized = text.replace(/\s+/g, ' ').trim();
-    if (!normalized) {
-      return [];
-    }
-    const characters = Array.from(normalized);
-    const lines = [];
-    let current = '';
-
-    for (let i = 0; i < characters.length; i += 1) {
-      const candidate = current + characters[i];
-      if (ctx.measureText(candidate).width > maxWidth && current) {
-        lines.push(current);
-        current = characters[i];
-      } else {
-        current = candidate;
-      }
-    }
-    if (current) {
-      lines.push(current);
-    }
-
-    if (typeof maxLines === 'number' && maxLines > 0 && lines.length > maxLines) {
-      const truncated = lines.slice(0, maxLines);
-      let lastLine = truncated[maxLines - 1];
-      while (
-        lastLine.length > 0 &&
-        ctx.measureText(lastLine + '…').width > maxWidth
-      ) {
-        lastLine = lastLine.slice(0, -1);
-      }
-      truncated[maxLines - 1] = lastLine ? lastLine + '…' : '…';
-      return truncated;
-    }
-
-    return lines;
-  }
-
-  function font(weight, size, family) {
-    return weight + ' ' + size + 'px ' + family;
   }
 
   function triggerDownload(blob, fileName) {
